@@ -1,0 +1,42 @@
+# Application Configuration - Remove hardcoding
+app:
+  name: "CipherQ Repurpose"
+  version: "2.0.0"
+  description: "Advanced Drug Repurposing Platform"
+
+ui:
+  theme:
+    primary_color: "#1f77b4"
+    background_color: "#ffffff"
+  hero:
+    height: 300
+    title: "CipherQ Repurpose"
+    subtitle: "Advanced Drug Repurposing Platform"
+
+thresholds:
+  quantum:
+    homo_lumo_max: 4.5
+    binding_affinity_max: 10.0
+    bbb_penetration_min: 0.5
+    drug_likeness_min: 0.6
+    cns_score_min: 0.3
+  
+  ml_scoring:
+    quantum_weight: 0.4
+    network_weight: 0.35
+    clinical_weight: 0.25
+    max_repurposing_likelihood: 95
+
+  safety:
+    hepatotox_thresholds:
+      low: 1.0
+      moderate: 0.7
+      high: 0.5
+    cardiotox_thresholds:
+      safe: 1.0
+      tolerated: 0.8
+      risky: 0.6
+
+pagination:
+  max_drugs_display: 20
+  max_results_per_page: 10

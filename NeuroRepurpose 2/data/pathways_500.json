@@ -1,0 +1,3135 @@
+[
+  {
+    "pathway_id": "hsa01100",
+    "name": "Metabolic pathways",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01200",
+    "name": "Carbon metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01210",
+    "name": "2-Oxocarboxylic acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01212",
+    "name": "Fatty acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01230",
+    "name": "Biosynthesis of amino acids",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01232",
+    "name": "Nucleotide metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01250",
+    "name": "Biosynthesis of nucleotide sugars",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01240",
+    "name": "Biosynthesis of cofactors",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01320",
+    "name": "Sulfur cycle",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00010",
+    "name": "Glycolysis / Gluconeogenesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00020",
+    "name": "Citrate cycle (TCA cycle)",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00030",
+    "name": "Pentose phosphate pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00040",
+    "name": "Pentose and glucuronate interconversions",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00051",
+    "name": "Fructose and mannose metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00052",
+    "name": "Galactose metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00053",
+    "name": "Ascorbate and aldarate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00500",
+    "name": "Starch and sucrose metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00620",
+    "name": "Pyruvate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00630",
+    "name": "Glyoxylate and dicarboxylate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00640",
+    "name": "Propanoate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00650",
+    "name": "Butanoate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00562",
+    "name": "Inositol phosphate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00190",
+    "name": "Oxidative phosphorylation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00910",
+    "name": "Nitrogen metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00920",
+    "name": "Sulfur metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00061",
+    "name": "Fatty acid biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00062",
+    "name": "Fatty acid elongation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00071",
+    "name": "Fatty acid degradation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00100",
+    "name": "Steroid biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00120",
+    "name": "Primary bile acid biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00140",
+    "name": "Steroid hormone biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00561",
+    "name": "Glycerolipid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00564",
+    "name": "Glycerophospholipid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00565",
+    "name": "Ether lipid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00600",
+    "name": "Sphingolipid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00590",
+    "name": "Arachidonic acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00591",
+    "name": "Linoleic acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00592",
+    "name": "alpha-Linolenic acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01040",
+    "name": "Biosynthesis of unsaturated fatty acids",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00230",
+    "name": "Purine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00240",
+    "name": "Pyrimidine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00250",
+    "name": "Alanine, aspartate and glutamate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00260",
+    "name": "Glycine, serine and threonine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00270",
+    "name": "Cysteine and methionine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00280",
+    "name": "Valine, leucine and isoleucine degradation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00290",
+    "name": "Valine, leucine and isoleucine biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00310",
+    "name": "Lysine degradation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00220",
+    "name": "Arginine biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00330",
+    "name": "Arginine and proline metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00340",
+    "name": "Histidine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00350",
+    "name": "Tyrosine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00360",
+    "name": "Phenylalanine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00380",
+    "name": "Tryptophan metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00400",
+    "name": "Phenylalanine, tyrosine and tryptophan biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00410",
+    "name": "beta-Alanine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00430",
+    "name": "Taurine and hypotaurine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00440",
+    "name": "Phosphonate and phosphinate metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00450",
+    "name": "Selenocompound metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00470",
+    "name": "D-Amino acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00480",
+    "name": "Glutathione metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00520",
+    "name": "Amino sugar and nucleotide sugar metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00541",
+    "name": "Biosynthesis of various nucleotide sugars",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00510",
+    "name": "N-Glycan biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00513",
+    "name": "Various types of N-glycan biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00512",
+    "name": "Mucin type O-glycan biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00515",
+    "name": "Mannose type O-glycan biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00514",
+    "name": "Other types of O-glycan biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00532",
+    "name": "Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00534",
+    "name": "Glycosaminoglycan biosynthesis - heparan sulfate / heparin",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00533",
+    "name": "Glycosaminoglycan biosynthesis - keratan sulfate",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00531",
+    "name": "Glycosaminoglycan degradation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00563",
+    "name": "Glycosylphosphatidylinositol (GPI)-anchor biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00601",
+    "name": "Glycosphingolipid biosynthesis - lacto and neolacto series",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00603",
+    "name": "Glycosphingolipid biosynthesis - globo and isoglobo series",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00604",
+    "name": "Glycosphingolipid biosynthesis - ganglio series",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00511",
+    "name": "Other glycan degradation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00730",
+    "name": "Thiamine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00740",
+    "name": "Riboflavin metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00750",
+    "name": "Vitamin B6 metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00760",
+    "name": "Nicotinate and nicotinamide metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00770",
+    "name": "Pantothenate and CoA biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00780",
+    "name": "Biotin metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00785",
+    "name": "Lipoic acid metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00790",
+    "name": "Folate biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00670",
+    "name": "One carbon pool by folate",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00830",
+    "name": "Retinol metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00860",
+    "name": "Porphyrin metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00130",
+    "name": "Ubiquinone and other terpenoid-quinone biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00900",
+    "name": "Terpenoid backbone biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00232",
+    "name": "Caffeine metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00524",
+    "name": "Neomycin, kanamycin and gentamicin biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00980",
+    "name": "Metabolism of xenobiotics by cytochrome P450",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00982",
+    "name": "Drug metabolism - cytochrome P450",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00983",
+    "name": "Drug metabolism - other enzymes",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03020",
+    "name": "RNA polymerase",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03022",
+    "name": "Basal transcription factors",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03040",
+    "name": "Spliceosome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03010",
+    "name": "Ribosome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa00970",
+    "name": "Aminoacyl-tRNA biosynthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03013",
+    "name": "Nucleocytoplasmic transport",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03015",
+    "name": "mRNA surveillance pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03008",
+    "name": "Ribosome biogenesis in eukaryotes",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03060",
+    "name": "Protein export",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04141",
+    "name": "Protein processing in endoplasmic reticulum",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04130",
+    "name": "SNARE interactions in vesicular transport",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04120",
+    "name": "Ubiquitin mediated proteolysis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04122",
+    "name": "Sulfur relay system",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03050",
+    "name": "Proteasome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03018",
+    "name": "RNA degradation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03030",
+    "name": "DNA replication",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03410",
+    "name": "Base excision repair",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03420",
+    "name": "Nucleotide excision repair",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03430",
+    "name": "Mismatch repair",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03440",
+    "name": "Homologous recombination",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03450",
+    "name": "Non-homologous end-joining",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03460",
+    "name": "Fanconi anemia pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03082",
+    "name": "ATP-dependent chromatin remodeling",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03083",
+    "name": "Polycomb repressive complex",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03250",
+    "name": "Viral life cycle - HIV-1",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03260",
+    "name": "Virion - Human immunodeficiency virus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03271",
+    "name": "Virion - Rotavirus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03264",
+    "name": "Virion - Flavivirus and Alphavirus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03265",
+    "name": "Virion - Ebolavirus, Lyssavirus and Morbillivirus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03273",
+    "name": "Virion - Lassa virus and SFTS virus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03272",
+    "name": "Virion - Hepatitis viruses",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03266",
+    "name": "Virion - Herpesvirus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03267",
+    "name": "Virion - Adenovirus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa02010",
+    "name": "ABC transporters",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04010",
+    "name": "MAPK signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04012",
+    "name": "ErbB signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04014",
+    "name": "Ras signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04015",
+    "name": "Rap1 signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04310",
+    "name": "Wnt signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04330",
+    "name": "Notch signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04340",
+    "name": "Hedgehog signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04350",
+    "name": "TGF-beta signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04390",
+    "name": "Hippo signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04392",
+    "name": "Hippo signaling pathway - multiple species",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04370",
+    "name": "VEGF signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04371",
+    "name": "Apelin signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04630",
+    "name": "JAK-STAT signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04064",
+    "name": "NF-kappa B signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04668",
+    "name": "TNF signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04066",
+    "name": "HIF-1 signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04068",
+    "name": "FoxO signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04020",
+    "name": "Calcium signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04070",
+    "name": "Phosphatidylinositol signaling system",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04072",
+    "name": "Phospholipase D signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04071",
+    "name": "Sphingolipid signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04024",
+    "name": "cAMP signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04022",
+    "name": "cGMP-PKG signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04151",
+    "name": "PI3K-Akt signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04152",
+    "name": "AMPK signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04150",
+    "name": "mTOR signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04080",
+    "name": "Neuroactive ligand-receptor interaction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04082",
+    "name": "Neuroactive ligand signaling",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04081",
+    "name": "Hormone signaling",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04060",
+    "name": "Cytokine-cytokine receptor interaction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04061",
+    "name": "Viral protein interaction with cytokine and cytokine receptor",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04512",
+    "name": "ECM-receptor interaction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04514",
+    "name": "Cell adhesion molecules",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04144",
+    "name": "Endocytosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04145",
+    "name": "Phagosome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04142",
+    "name": "Lysosome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04146",
+    "name": "Peroxisome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04140",
+    "name": "Autophagy - animal",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04136",
+    "name": "Autophagy - other",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04137",
+    "name": "Mitophagy - animal",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04148",
+    "name": "Efferocytosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04110",
+    "name": "Cell cycle",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04114",
+    "name": "Oocyte meiosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04210",
+    "name": "Apoptosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04215",
+    "name": "Apoptosis - multiple species",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04216",
+    "name": "Ferroptosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04217",
+    "name": "Necroptosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04115",
+    "name": "p53 signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04218",
+    "name": "Cellular senescence",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04510",
+    "name": "Focal adhesion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04520",
+    "name": "Adherens junction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04530",
+    "name": "Tight junction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04540",
+    "name": "Gap junction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04550",
+    "name": "Signaling pathways regulating pluripotency of stem cells",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04814",
+    "name": "Motor proteins",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04820",
+    "name": "Cytoskeleton in muscle cells",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04810",
+    "name": "Regulation of actin cytoskeleton",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04640",
+    "name": "Hematopoietic cell lineage",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04610",
+    "name": "Complement and coagulation cascades",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04611",
+    "name": "Platelet activation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04613",
+    "name": "Neutrophil extracellular trap formation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04620",
+    "name": "Toll-like receptor signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04621",
+    "name": "NOD-like receptor signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04622",
+    "name": "RIG-I-like receptor signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04623",
+    "name": "Cytosolic DNA-sensing pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04625",
+    "name": "C-type lectin receptor signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04650",
+    "name": "Natural killer cell mediated cytotoxicity",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04612",
+    "name": "Antigen processing and presentation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04660",
+    "name": "T cell receptor signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04658",
+    "name": "Th1 and Th2 cell differentiation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04659",
+    "name": "Th17 cell differentiation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04657",
+    "name": "IL-17 signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04662",
+    "name": "B cell receptor signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04664",
+    "name": "Fc epsilon RI signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04666",
+    "name": "Fc gamma R-mediated phagocytosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04670",
+    "name": "Leukocyte transendothelial migration",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04672",
+    "name": "Intestinal immune network for IgA production",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04062",
+    "name": "Chemokine signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04911",
+    "name": "Insulin secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04910",
+    "name": "Insulin signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04922",
+    "name": "Glucagon signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04923",
+    "name": "Regulation of lipolysis in adipocytes",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04920",
+    "name": "Adipocytokine signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa03320",
+    "name": "PPAR signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04929",
+    "name": "GnRH secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04912",
+    "name": "GnRH signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04913",
+    "name": "Ovarian steroidogenesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04915",
+    "name": "Estrogen signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04914",
+    "name": "Progesterone-mediated oocyte maturation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04917",
+    "name": "Prolactin signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04921",
+    "name": "Oxytocin signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04926",
+    "name": "Relaxin signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04935",
+    "name": "Growth hormone synthesis, secretion and action",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04918",
+    "name": "Thyroid hormone synthesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04919",
+    "name": "Thyroid hormone signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04928",
+    "name": "Parathyroid hormone synthesis, secretion and action",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04916",
+    "name": "Melanogenesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04924",
+    "name": "Renin secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04614",
+    "name": "Renin-angiotensin system",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04925",
+    "name": "Aldosterone synthesis and secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04927",
+    "name": "Cortisol synthesis and secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04260",
+    "name": "Cardiac muscle contraction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04261",
+    "name": "Adrenergic signaling in cardiomyocytes",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04270",
+    "name": "Vascular smooth muscle contraction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04970",
+    "name": "Salivary secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04971",
+    "name": "Gastric acid secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04972",
+    "name": "Pancreatic secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04976",
+    "name": "Bile secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04973",
+    "name": "Carbohydrate digestion and absorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04974",
+    "name": "Protein digestion and absorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04975",
+    "name": "Fat digestion and absorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04979",
+    "name": "Cholesterol metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04977",
+    "name": "Vitamin digestion and absorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04981",
+    "name": "Folate transport and metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04980",
+    "name": "Cobalamin transport and metabolism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04978",
+    "name": "Mineral absorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04962",
+    "name": "Vasopressin-regulated water reabsorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04960",
+    "name": "Aldosterone-regulated sodium reabsorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04961",
+    "name": "Endocrine and other factor-regulated calcium reabsorption",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04964",
+    "name": "Proximal tubule bicarbonate reclamation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04966",
+    "name": "Collecting duct acid secretion",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04724",
+    "name": "Glutamatergic synapse",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04727",
+    "name": "GABAergic synapse",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04725",
+    "name": "Cholinergic synapse",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04728",
+    "name": "Dopaminergic synapse",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04726",
+    "name": "Serotonergic synapse",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04720",
+    "name": "Long-term potentiation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04730",
+    "name": "Long-term depression",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04723",
+    "name": "Retrograde endocannabinoid signaling",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04721",
+    "name": "Synaptic vesicle cycle",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04722",
+    "name": "Neurotrophin signaling pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04744",
+    "name": "Phototransduction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04740",
+    "name": "Olfactory transduction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04742",
+    "name": "Taste transduction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04750",
+    "name": "Inflammatory mediator regulation of TRP channels",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04360",
+    "name": "Axon guidance",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04380",
+    "name": "Osteoclast differentiation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04382",
+    "name": "Cornified envelope formation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04211",
+    "name": "Longevity regulating pathway",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04213",
+    "name": "Longevity regulating pathway - multiple species",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04710",
+    "name": "Circadian rhythm",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04713",
+    "name": "Circadian entrainment",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04714",
+    "name": "Thermogenesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05200",
+    "name": "Pathways in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05202",
+    "name": "Transcriptional misregulation in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05206",
+    "name": "MicroRNAs in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05205",
+    "name": "Proteoglycans in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05204",
+    "name": "Chemical carcinogenesis - DNA adducts",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05207",
+    "name": "Chemical carcinogenesis - receptor activation",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05208",
+    "name": "Chemical carcinogenesis - reactive oxygen species",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05203",
+    "name": "Viral carcinogenesis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05230",
+    "name": "Central carbon metabolism in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05231",
+    "name": "Choline metabolism in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05235",
+    "name": "PD-L1 expression and PD-1 checkpoint pathway in cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05210",
+    "name": "Colorectal cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05212",
+    "name": "Pancreatic cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05225",
+    "name": "Hepatocellular carcinoma",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05226",
+    "name": "Gastric cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05214",
+    "name": "Glioma",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05216",
+    "name": "Thyroid cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05221",
+    "name": "Acute myeloid leukemia",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05220",
+    "name": "Chronic myeloid leukemia",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05217",
+    "name": "Basal cell carcinoma",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05218",
+    "name": "Melanoma",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05211",
+    "name": "Renal cell carcinoma",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05219",
+    "name": "Bladder cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05215",
+    "name": "Prostate cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05213",
+    "name": "Endometrial cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05224",
+    "name": "Breast cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05222",
+    "name": "Small cell lung cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05223",
+    "name": "Non-small cell lung cancer",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05166",
+    "name": "Human T-cell leukemia virus 1 infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05170",
+    "name": "Human immunodeficiency virus 1 infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05161",
+    "name": "Hepatitis B",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05160",
+    "name": "Hepatitis C",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05171",
+    "name": "Coronavirus disease - COVID-19",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05164",
+    "name": "Influenza A",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05162",
+    "name": "Measles",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05168",
+    "name": "Herpes simplex virus 1 infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05163",
+    "name": "Human cytomegalovirus infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05167",
+    "name": "Kaposi sarcoma-associated herpesvirus infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05169",
+    "name": "Epstein-Barr virus infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05165",
+    "name": "Human papillomavirus infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05110",
+    "name": "Vibrio cholerae infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05120",
+    "name": "Epithelial cell signaling in Helicobacter pylori infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05130",
+    "name": "Pathogenic Escherichia coli infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05132",
+    "name": "Salmonella infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05131",
+    "name": "Shigellosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05135",
+    "name": "Yersinia infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05133",
+    "name": "Pertussis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05134",
+    "name": "Legionellosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05150",
+    "name": "Staphylococcus aureus infection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05152",
+    "name": "Tuberculosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05100",
+    "name": "Bacterial invasion of epithelial cells",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05146",
+    "name": "Amoebiasis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05144",
+    "name": "Malaria",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05145",
+    "name": "Toxoplasmosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05140",
+    "name": "Leishmaniasis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05142",
+    "name": "Chagas disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05143",
+    "name": "African trypanosomiasis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05310",
+    "name": "Asthma",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05322",
+    "name": "Systemic lupus erythematosus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05323",
+    "name": "Rheumatoid arthritis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05320",
+    "name": "Autoimmune thyroid disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05321",
+    "name": "Inflammatory bowel disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05330",
+    "name": "Allograft rejection",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05332",
+    "name": "Graft-versus-host disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05340",
+    "name": "Primary immunodeficiency",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05010",
+    "name": "Alzheimer disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05012",
+    "name": "Parkinson disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05014",
+    "name": "Amyotrophic lateral sclerosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05016",
+    "name": "Huntington disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05017",
+    "name": "Spinocerebellar ataxia",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05020",
+    "name": "Prion disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05022",
+    "name": "Pathways of neurodegeneration - multiple diseases",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05030",
+    "name": "Cocaine addiction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05031",
+    "name": "Amphetamine addiction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05032",
+    "name": "Morphine addiction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05033",
+    "name": "Nicotine addiction",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05034",
+    "name": "Alcoholism",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05417",
+    "name": "Lipid and atherosclerosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05418",
+    "name": "Fluid shear stress and atherosclerosis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05410",
+    "name": "Hypertrophic cardiomyopathy",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05412",
+    "name": "Arrhythmogenic right ventricular cardiomyopathy",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05414",
+    "name": "Dilated cardiomyopathy",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05415",
+    "name": "Diabetic cardiomyopathy",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa05416",
+    "name": "Viral myocarditis",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04930",
+    "name": "Type II diabetes mellitus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04940",
+    "name": "Type I diabetes mellitus",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04950",
+    "name": "Maturity onset diabetes of the young",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04936",
+    "name": "Alcoholic liver disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04932",
+    "name": "Non-alcoholic fatty liver disease",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04931",
+    "name": "Insulin resistance",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04933",
+    "name": "AGE-RAGE signaling pathway in diabetic complications",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa04934",
+    "name": "Cushing syndrome",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01521",
+    "name": "EGFR tyrosine kinase inhibitor resistance",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01524",
+    "name": "Platinum drug resistance",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01523",
+    "name": "Antifolate resistance",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "hsa01522",
+    "name": "Endocrine resistance",
+    "species": "Homo sapiens",
+    "source": "kegg"
+  },
+  {
+    "pathway_id": "WP100",
+    "name": "Glutathione metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP100",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP106",
+    "name": "Alanine and aspartate metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP106",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP107",
+    "name": "Translation factors",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP107",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP111",
+    "name": "Electron transport chain: OXPHOS system in mitochondria",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP111",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP117",
+    "name": "GPCRs, other",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP117",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP12",
+    "name": "Osteoclast signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP12",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP127",
+    "name": "IL5 signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP127",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP129",
+    "name": "Matrix metalloproteinases",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP129",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP134",
+    "name": "Pentose phosphate metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP134",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP136",
+    "name": "Phase I biotransformations, non-P450",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP136",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP138",
+    "name": "Androgen receptor signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP138",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1403",
+    "name": "AMP-activated protein kinase signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1403",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1422",
+    "name": "Sphingolipid pathway",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1422",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1423",
+    "name": "Ganglio sphingolipid metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1423",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1424",
+    "name": "Globo sphingolipid metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1424",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1425",
+    "name": "Bone morphogenic protein signaling and regulation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1425",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP143",
+    "name": "Fatty acid beta-oxidation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP143",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1433",
+    "name": "Nucleotide-binding oligomerization domain (NOD) pathway",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1433",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1434",
+    "name": "Osteopontin signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1434",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1438",
+    "name": "Influenza A virus infection",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1438",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1449",
+    "name": "Regulation of toll-like receptor signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1449",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1455",
+    "name": "Serotonin transporter activity",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1455",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1471",
+    "name": "Target of rapamycin signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1471",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1495",
+    "name": "Glycine metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1495",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP15",
+    "name": "Selenium micronutrient network",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP15",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1528",
+    "name": "Physiological and pathological hypertrophy of the heart",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1528",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1530",
+    "name": "miRNA regulation of DNA damage response",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1530",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1531",
+    "name": "Vitamin D metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1531",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1533",
+    "name": "Vitamin B12 metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1533",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1539",
+    "name": "Angiogenesis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1539",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1541",
+    "name": "Energy metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1541",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1544",
+    "name": "MicroRNAs in cardiomyocyte hypertrophy",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1544",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1545",
+    "name": "miRNAs involved in DNA damage response",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1545",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1559",
+    "name": "Transcription factors regulate miRNAs related to cardiac hypertrophy",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1559",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1584",
+    "name": "Type II diabetes mellitus",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1584",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1589",
+    "name": "Folate-alcohol and cancer pathway hypotheses",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1589",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1591",
+    "name": "Heart development",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1591",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1600",
+    "name": "Nicotine metabolism in liver cells",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1600",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1601",
+    "name": "Fluoropyrimidine activity",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1601",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1602",
+    "name": "Nicotine effect on dopaminergic neurons",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1602",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1603",
+    "name": "Nicotine effect on chromaffin cells",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1603",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1604",
+    "name": "Codeine and morphine metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1604",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP167",
+    "name": "Eicosanoid synthesis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP167",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP170",
+    "name": "Nuclear receptors",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP170",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1742",
+    "name": "TP53 network",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1742",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP176",
+    "name": "Folate metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP176",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1772",
+    "name": "Apoptosis modulation and signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1772",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1775",
+    "name": "Cell cycle checkpoints",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1775",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1780",
+    "name": "ABC-family proteins mediated transport",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1780",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1781",
+    "name": "Advanced glycosylation endproduct receptor signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1781",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1784",
+    "name": "Apoptotic execution phase",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1784",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1785",
+    "name": "Asparagine N-linked glycosylation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1785",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1788",
+    "name": "Bile acid and bile salt metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1788",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1789",
+    "name": "Insulin-like Growth Factor-2 mRNA Binding Proteins binding to RNA",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1789",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP179",
+    "name": "Cell cycle",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP179",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1793",
+    "name": "Cell junction organization",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1793",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1794",
+    "name": "Cell surface interactions at the vascular wall",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1794",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1795",
+    "name": "Cholesterol biosynthesis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1795",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1797",
+    "name": "Circadian Clock",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1797",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1798",
+    "name": "Complement cascade",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1798",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1799",
+    "name": "Costimulation by the CD28 family",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1799",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1800",
+    "name": "Presynaptic depolarization and calcium channel opening",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1800",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1802",
+    "name": "Dissolution of Fibrin Clot",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1802",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1803",
+    "name": "DNA Damage Bypass",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1803",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1804",
+    "name": "DNA Damage Reversal",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1804",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1809",
+    "name": "Effects of PIP2 hydrolysis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1809",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1811",
+    "name": "Eukaryotic translation elongation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1811",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1812",
+    "name": "Eukaryotic translation initiation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1812",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1813",
+    "name": "Eukaryotic translation termination",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1813",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1815",
+    "name": "Factors involved in megakaryocyte development and platelet production",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1815",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1818",
+    "name": "Formation of Fibrin Clot and the Clotting Cascade",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1818",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1820",
+    "name": "Gap junction trafficking and regulation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1820",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1822",
+    "name": "Generic transcription pathway",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1822",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1823",
+    "name": "GP1b-IX-V activation signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1823",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1826",
+    "name": "GPVI-mediated activation cascade",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1826",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1829",
+    "name": "Immunoregulatory interactions between lymphoid and non-lymphoid cells",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1829",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP183",
+    "name": "Proteasome degradation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP183",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1831",
+    "name": "Integration of energy metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1831",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1835",
+    "name": "Interferon alpha/beta signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1835",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1836",
+    "name": "Interferon gamma signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1836",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1838",
+    "name": "Interleukin-1 processing",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1838",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1839",
+    "name": "Interleukin-1 family signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1839",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1840",
+    "name": "Interleukin-3, Interleukin-5 and GM-CSF signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1840",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1841",
+    "name": "Intrinsic Pathway for Apoptosis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1841",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1842",
+    "name": "Kinesins",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1842",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1843",
+    "name": "L1CAM interactions",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1843",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1845",
+    "name": "MAPK targets/ Nuclear events mediated by MAP kinases",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1845",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP185",
+    "name": "Integrin-mediated cell adhesion",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP185",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1850",
+    "name": "Metabolism of nitric oxide: NOS3 activation and regulation",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1850",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1852",
+    "name": "Metabolism of porphyrins",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1852",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1857",
+    "name": "Metabolism of water-soluble vitamins and cofactors",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1857",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1858",
+    "name": "Mitotic G1 phase and G1/S transition",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1858",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1859",
+    "name": "Mitotic G2-G2/M phases",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1859",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP186",
+    "name": "Homologous recombination",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP186",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1861",
+    "name": "mRNA Capping",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1861",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1862",
+    "name": "mRNA Editing",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1862",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1865",
+    "name": "Myogenesis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1865",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1866",
+    "name": "NCAM signaling for neurite out-growth",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1866",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1867",
+    "name": "Nephrin family interactions",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1867",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1868",
+    "name": "Netrin-1 signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1868",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1870",
+    "name": "Neurotransmitter clearance",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1870",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1871",
+    "name": "Neurotransmitter release cycle",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1871",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1872",
+    "name": "Neurotransmitter uptake and metabolism In glial cells",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1872",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1873",
+    "name": "Signaling by NTRK1",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1873",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1874",
+    "name": "Nucleosome assembly",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1874",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1877",
+    "name": "Passive transport by Aquaporins",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1877",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1878",
+    "name": "Peroxisomal lipid metabolism",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1878",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1883",
+    "name": "Platelet adhesion to exposed collagen",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1883",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1884",
+    "name": "Platelet Aggregation (Plug Formation)",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1884",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1885",
+    "name": "Platelet homeostasis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1885",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1887",
+    "name": "Post-translational modification: synthesis of GPI-anchored proteins",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1887",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1889",
+    "name": "Processing of Capped Intron-Containing Pre-mRNA",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1889",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1890",
+    "name": "Processing of Capped Intronless Pre-mRNA",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1890",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1892",
+    "name": "Protein folding",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1892",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1895",
+    "name": "Rap1 signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1895",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1896",
+    "name": "Regulation of apoptosis",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1896",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1902",
+    "name": "Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1902",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1903",
+    "name": "Response to elevated platelet cytosolic Ca ions",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1903",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1904",
+    "name": "DDX58/IFIH1-mediated induction of interferon-alpha/beta",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1904",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1906",
+    "name": "RNA Polymerase II Transcription",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1906",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1907",
+    "name": "Semaphorin interactions",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1907",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1908",
+    "name": "Signal amplification",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1908",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1909",
+    "name": "Signal regulatory protein family interactions",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1909",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1910",
+    "name": "Signaling by EGFR",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1910",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1913",
+    "name": "Signaling by insulin receptor",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1913",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1916",
+    "name": "Signaling by PDGF",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1916",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1917",
+    "name": "Signaling by Rho GTPases",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1917",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1918",
+    "name": "Signaling by ROBO receptors",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1918",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1919",
+    "name": "Signaling by VEGF",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1919",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1925",
+    "name": "Synthesis of DNA",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1925",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1926",
+    "name": "Transport of glycerol from adipocytes to liver by aquaporins",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1926",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1927",
+    "name": "TCR signaling",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1927",
+    "source": "wikipathways"
+  },
+  {
+    "pathway_id": "WP1928",
+    "name": "Telomere Maintenance",
+    "species": "Homo sapiens",
+    "url": "https://classic.wikipathways.org/index.php/Pathway:WP1928",
+    "source": "wikipathways"
+  }
+]

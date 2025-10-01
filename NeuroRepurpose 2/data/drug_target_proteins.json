@@ -1,0 +1,2293 @@
+[
+  {
+    "gene_name": "ABCG2",
+    "uniprot_id": "Q9UNQ0",
+    "name": "Broad substrate specificity ATP-binding cassette transporter ABCG2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5NJ3",
+      "5NJG",
+      "6ETI",
+      "6FEQ",
+      "6FFC",
+      "6HBU",
+      "6HCO",
+      "6HIJ",
+      "6HZM",
+      "6VXF"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ACE",
+    "uniprot_id": "P12821",
+    "name": "Angiotensin-converting enzyme",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1O86",
+      "1O8A",
+      "1UZE",
+      "1UZF",
+      "2C6F",
+      "2C6N",
+      "2IUL",
+      "2IUX",
+      "2OC2",
+      "2XY9"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ACHE",
+    "uniprot_id": "P22303",
+    "name": "Acetylcholinesterase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1B41",
+      "1F8U",
+      "1VZJ",
+      "2X8B",
+      "3LII",
+      "4BDT",
+      "4EY4",
+      "4EY5",
+      "4EY6",
+      "4EY7"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ADORA1",
+    "uniprot_id": "P30542",
+    "name": "Adenosine receptor A1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5N2S",
+      "5UEN",
+      "6D9H",
+      "7LD3",
+      "7LD4"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ADRA1A",
+    "uniprot_id": "P25100",
+    "name": "Alpha-1D adrenergic receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ADRA2A",
+    "uniprot_id": "P08913",
+    "name": "Alpha-2A adrenergic receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1HLL",
+      "1HO9",
+      "1HOD",
+      "1HOF",
+      "6K42",
+      "6KUX",
+      "6KUY",
+      "7EJ0",
+      "7EJ8",
+      "7EJA"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ADRB1",
+    "uniprot_id": "P08588",
+    "name": "Beta-1 adrenergic receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2LSQ",
+      "7BTS",
+      "7BU6",
+      "7BU7",
+      "7BVQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ADRB2",
+    "uniprot_id": "P07550",
+    "name": "Beta-2 adrenergic receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1GQ4",
+      "2R4R",
+      "2R4S",
+      "2RH1",
+      "3D4S",
+      "3KJ6",
+      "3NY8",
+      "3NY9",
+      "3NYA",
+      "3P0G"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "AGTR1",
+    "uniprot_id": "P30556",
+    "name": "Type-1 angiotensin II receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "4YAY",
+      "4ZUD",
+      "6DO1",
+      "6OS0",
+      "6OS1",
+      "6OS2"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ALK",
+    "uniprot_id": "Q9UM73",
+    "name": "ALK tyrosine kinase receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2KUP",
+      "2KUQ",
+      "2XB7",
+      "2XBA",
+      "2XP2",
+      "2YFX",
+      "2YHV",
+      "2YJR",
+      "2YJS",
+      "2YS5"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ALOX5",
+    "uniprot_id": "P09917",
+    "name": "Polyunsaturated fatty acid 5-lipoxygenase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3O8Y",
+      "3V92",
+      "3V98",
+      "3V99",
+      "6N2W",
+      "6NCF",
+      "7TTJ",
+      "7TTK",
+      "7TTL"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "AMPK",
+    "uniprot_id": "Q9Y478",
+    "name": "5'-AMP-activated protein kinase subunit beta-1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "4CFE",
+      "4CFF",
+      "4ZHX",
+      "5EZV",
+      "5ISO",
+      "6B1U",
+      "6C9F",
+      "6C9G",
+      "6C9H",
+      "6C9J"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "AR",
+    "uniprot_id": "P10275",
+    "name": "Androgen receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1E3G",
+      "1GS4",
+      "1T5Z",
+      "1T63",
+      "1T65",
+      "1XJ7",
+      "1XOW",
+      "1XQ3",
+      "1Z95",
+      "2AM9"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ATP1A1",
+    "uniprot_id": "P05023",
+    "name": "Sodium/potassium-transporting ATPase subunit alpha-1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7E1Z",
+      "7E20",
+      "7E21"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ATP4A",
+    "uniprot_id": "P20648",
+    "name": "Potassium-transporting ATPase alpha chain 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "AVPR2",
+    "uniprot_id": "P30518",
+    "name": "Vasopressin V2 receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "4JQI",
+      "6NI2",
+      "6U1N",
+      "7BB6",
+      "7BB7",
+      "7DF9",
+      "7DFA",
+      "7DFB",
+      "7DFC",
+      "7DW9"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "BCL2",
+    "uniprot_id": "P10415",
+    "name": "Apoptosis regulator Bcl-2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1G5M",
+      "1GJH",
+      "1YSW",
+      "2O21",
+      "2O22",
+      "2O2F",
+      "2W3L",
+      "2XA0",
+      "4AQ3",
+      "4IEH"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "BRAF",
+    "uniprot_id": "P15056",
+    "name": "Serine/threonine-protein kinase B-raf",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1UWH",
+      "1UWJ",
+      "2FB8",
+      "2L05",
+      "3C4C",
+      "3D4Q",
+      "3IDP",
+      "3II5",
+      "3NY5",
+      "3OG7"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CA2",
+    "uniprot_id": "P00918",
+    "name": "Carbonic anhydrase 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "12CA",
+      "1A42",
+      "1AM6",
+      "1AVN",
+      "1BCD",
+      "1BIC",
+      "1BN1",
+      "1BN3",
+      "1BN4",
+      "1BNM"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CACNA1C",
+    "uniprot_id": "Q13936",
+    "name": "Voltage-dependent L-type calcium channel subunit alpha-1C",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1T0J",
+      "2BE6",
+      "2F3Y",
+      "2F3Z",
+      "2LQC",
+      "3G43",
+      "3OXQ",
+      "5V2P",
+      "5V2Q",
+      "6C0A"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CACNA1G",
+    "uniprot_id": "O43497",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1G",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6KZO",
+      "6KZP"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CACNA2D1",
+    "uniprot_id": "P54289",
+    "name": "Voltage-dependent calcium channel subunit alpha-2/delta-1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7MIX",
+      "7MIY",
+      "7UHF",
+      "7UHG",
+      "7VFS",
+      "7VFU",
+      "7VFV",
+      "7VFW",
+      "7XLQ",
+      "7YG5"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CALCR",
+    "uniprot_id": "P30988",
+    "name": "Calcitonin receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5II0",
+      "5UZ7",
+      "6NIY",
+      "6PFO",
+      "6PGQ",
+      "7TYF",
+      "7TYH",
+      "7TYI",
+      "7TYL",
+      "7TYN"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CASR",
+    "uniprot_id": "P41180",
+    "name": "Extracellular calcium-sensing receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5FBH",
+      "5FBK",
+      "5K5S",
+      "5K5T",
+      "7DTT",
+      "7DTU",
+      "7DTV",
+      "7DTW",
+      "7E6T",
+      "7E6U"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CD20",
+    "uniprot_id": "P11836",
+    "name": "B-lymphocyte antigen CD20",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2OSL",
+      "3BKY",
+      "3PP4",
+      "6VJA",
+      "6Y90",
+      "6Y92",
+      "6Y97",
+      "6Y9A",
+      "8VGN",
+      "8VGO"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CD274",
+    "uniprot_id": "Q9NZQ7",
+    "name": "Programmed cell death 1 ligand 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3BIK",
+      "3BIS",
+      "3FN3",
+      "3SBW",
+      "4Z18",
+      "4ZQK",
+      "5C3T",
+      "5GGT",
+      "5GRJ",
+      "5IUS"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CD80",
+    "uniprot_id": "P33681",
+    "name": "T-lymphocyte activation antigen CD80",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1DR9",
+      "1I8L",
+      "7TPS",
+      "8FXW",
+      "8FXZ",
+      "8HXA"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CDK4",
+    "uniprot_id": "P11802",
+    "name": "Cyclin-dependent kinase 4",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2W96",
+      "2W99",
+      "2W9F",
+      "2W9Z",
+      "3G33",
+      "5FWK",
+      "5FWL",
+      "5FWM",
+      "5FWP",
+      "6P8E"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CHRM3",
+    "uniprot_id": "P20309",
+    "name": "Muscarinic acetylcholine receptor M3",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2CSA",
+      "8E9W",
+      "8E9Y",
+      "8E9Z",
+      "8EA0"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CLCN2",
+    "uniprot_id": "P51788",
+    "name": "Chloride channel protein 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7XF5",
+      "7XJA",
+      "8GQU",
+      "8TA2",
+      "8TA3",
+      "8TA4",
+      "8TA5",
+      "8TA6"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "COMT",
+    "uniprot_id": "P21964",
+    "name": "Catechol O-methyltransferase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3A7E",
+      "3BWM",
+      "3BWY",
+      "4PYI",
+      "4PYJ",
+      "4PYK",
+      "4XUC",
+      "4XUD",
+      "4XUE",
+      "5LSA"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CSF3R",
+    "uniprot_id": "Q99062",
+    "name": "Granulocyte colony-stimulating factor receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2D9Q"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CTLA4",
+    "uniprot_id": "P16410",
+    "name": "Cytotoxic T-lymphocyte protein 4",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1AH1",
+      "1H6E",
+      "1I85",
+      "1I8L",
+      "2X44",
+      "3BX7",
+      "3OSK",
+      "5GGV",
+      "5TRU",
+      "5XJ3"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CYP17A1",
+    "uniprot_id": "P05093",
+    "name": "Steroid 17-alpha-hydroxylase/17,20 lyase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3RUK",
+      "3SWZ",
+      "4NKV",
+      "4NKW",
+      "4NKX",
+      "4NKY",
+      "4NKZ",
+      "5IRQ",
+      "5IRV",
+      "5UYS"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CYP19A1",
+    "uniprot_id": "P11511",
+    "name": "Aromatase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3EQM",
+      "3S79",
+      "3S7S",
+      "4GL5",
+      "4GL7",
+      "4KQ8",
+      "5JKV",
+      "5JKW",
+      "5JL6",
+      "5JL7"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "CYSLTR1",
+    "uniprot_id": "Q9Y271",
+    "name": "Cysteinyl leukotriene receptor 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6RZ4",
+      "6RZ5"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DDC",
+    "uniprot_id": "P20711",
+    "name": "Aromatic-L-amino-acid decarboxylase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3RBF",
+      "3RBL",
+      "3RCH",
+      "8OR9",
+      "8ORA"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DHFR",
+    "uniprot_id": "P00374",
+    "name": "Dihydrofolate reductase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BOZ",
+      "1DHF",
+      "1DLR",
+      "1DLS",
+      "1DRF",
+      "1HFP",
+      "1HFQ",
+      "1HFR",
+      "1KMS",
+      "1KMV"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DHODH",
+    "uniprot_id": "Q02127",
+    "name": "Dihydroorotate dehydrogenase (quinone), mitochondrial",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1D3G",
+      "1D3H",
+      "2B0M",
+      "2BXV",
+      "2FPT",
+      "2FPV",
+      "2FPY",
+      "2FQI",
+      "2PRH",
+      "2PRL"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DHPS",
+    "uniprot_id": "P49366",
+    "name": "Deoxyhypusine synthase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1DHS",
+      "1RLZ",
+      "1ROZ",
+      "1RQD",
+      "6P4V",
+      "6PGR",
+      "6WKZ",
+      "6WL6",
+      "6XXH",
+      "6XXI"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DPP4",
+    "uniprot_id": "P27487",
+    "name": "Dipeptidyl peptidase 4",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1J2E",
+      "1N1M",
+      "1NU6",
+      "1NU8",
+      "1PFQ",
+      "1R9M",
+      "1R9N",
+      "1RWQ",
+      "1TK3",
+      "1TKR"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DRD2",
+    "uniprot_id": "P14416",
+    "name": "D(2) dopamine receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5AER",
+      "6CM4",
+      "6LUQ",
+      "6VMS",
+      "7DFP",
+      "7JVR",
+      "8IRS",
+      "8TZQ",
+      "8U02"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "DRD3",
+    "uniprot_id": "P35462",
+    "name": "D(3) dopamine receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3PBL",
+      "7CMU",
+      "7CMV",
+      "8IRT",
+      "9F33",
+      "9F34"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "EGFR",
+    "uniprot_id": "P00533",
+    "name": "Epidermal growth factor receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1IVO",
+      "1M14",
+      "1M17",
+      "1MOX",
+      "1NQL",
+      "1XKK",
+      "1YY9",
+      "1Z9I",
+      "2EB2",
+      "2EB3"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "EPOR",
+    "uniprot_id": "P19235",
+    "name": "Erythropoietin receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1CN4",
+      "1EBA",
+      "1EBP",
+      "1EER",
+      "1ERN",
+      "2JIX",
+      "2MV6",
+      "4Y5V",
+      "4Y5X",
+      "4Y5Y"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ERBB2",
+    "uniprot_id": "P04626",
+    "name": "Receptor tyrosine-protein kinase erbB-2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1MFG",
+      "1MFL",
+      "1MW4",
+      "1N8Z",
+      "1QR1",
+      "1S78",
+      "2A91",
+      "2JWA",
+      "2KS1",
+      "2L4K"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ESR1",
+    "uniprot_id": "P03372",
+    "name": "Estrogen receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1A52",
+      "1ERE",
+      "1ERR",
+      "1G50",
+      "1GWQ",
+      "1GWR",
+      "1HCP",
+      "1HCQ",
+      "1L2I",
+      "1PCG"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "F10",
+    "uniprot_id": "P00742",
+    "name": "Coagulation factor X",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1C5M",
+      "1EZQ",
+      "1F0R",
+      "1F0S",
+      "1FAX",
+      "1FJS",
+      "1FXY",
+      "1G2L",
+      "1G2M",
+      "1HCG"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "F2",
+    "uniprot_id": "P00734",
+    "name": "Prothrombin",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1A2C",
+      "1A3B",
+      "1A3E",
+      "1A46",
+      "1A4W",
+      "1A5G",
+      "1A61",
+      "1ABI",
+      "1ABJ",
+      "1AD8"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "F2R",
+    "uniprot_id": "P25116",
+    "name": "Proteinase-activated receptor 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1NRN",
+      "1NRO",
+      "1NRP",
+      "1NRQ",
+      "1NRR",
+      "3BEF",
+      "3HKI",
+      "3HKJ",
+      "3LU9",
+      "3VW7"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "FDPS",
+    "uniprot_id": "P14324",
+    "name": "Farnesyl pyrophosphate synthase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1YQ7",
+      "1YV5",
+      "1ZW5",
+      "2F7M",
+      "2F89",
+      "2F8C",
+      "2F8Z",
+      "2F92",
+      "2F94",
+      "2F9K"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "GLP1R",
+    "uniprot_id": "P43220",
+    "name": "Glucagon-like peptide 1 receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3C59",
+      "3C5T",
+      "3IOL",
+      "4ZGM",
+      "5E94",
+      "5NX2",
+      "5OTT",
+      "5OTU",
+      "5OTV",
+      "5OTW"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "GRIA2",
+    "uniprot_id": "P42262",
+    "name": "Glutamate receptor 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2WJW",
+      "2WJX",
+      "2XHD",
+      "3R7X",
+      "3RN8",
+      "3RNN",
+      "3UA8",
+      "5H8S",
+      "5YBF",
+      "5YBG"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "GRIN1",
+    "uniprot_id": "Q05586",
+    "name": "Glutamate receptor ionotropic, NMDA 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2HQW",
+      "2NR1",
+      "3BYA",
+      "5H8F",
+      "5H8H",
+      "5H8N",
+      "5H8Q",
+      "5I2K",
+      "5I2N",
+      "5KCJ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "GUCY1A1",
+    "uniprot_id": "Q02108",
+    "name": "Guanylate cyclase soluble subunit alpha-1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3UVJ",
+      "4NI2",
+      "6JT0",
+      "6JT1",
+      "6JT2",
+      "7D9R",
+      "7D9S",
+      "7D9T",
+      "7D9U",
+      "8HBE"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "HCAR2",
+    "uniprot_id": "Q8TDS4",
+    "name": "Hydroxycarboxylic acid receptor 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7XK2",
+      "7ZL9",
+      "7ZLY",
+      "8H2G",
+      "8I7V",
+      "8I7W",
+      "8IHB",
+      "8IHF",
+      "8IHH",
+      "8IHI"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "HCN4",
+    "uniprot_id": "Q9Y3Q4",
+    "name": "Potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 4",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2MNG",
+      "3OTF",
+      "3U11",
+      "4HBN",
+      "4KL1",
+      "4NVP",
+      "6GYN",
+      "6GYO"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "HMGCR",
+    "uniprot_id": "P04035",
+    "name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1DQ8",
+      "1DQ9",
+      "1DQA",
+      "1HW8",
+      "1HW9",
+      "1HWI",
+      "1HWJ",
+      "1HWK",
+      "1HWL",
+      "2Q1L"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "HRH1",
+    "uniprot_id": "P35367",
+    "name": "Histamine H1 receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3RZE",
+      "7DFL",
+      "8YN2"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "HTR2A",
+    "uniprot_id": "P28223",
+    "name": "5-hydroxytryptamine receptor 2A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6A93",
+      "6A94",
+      "6WGT",
+      "6WH4",
+      "6WHA",
+      "7RAN",
+      "7VOD",
+      "7VOE",
+      "7WC4",
+      "7WC5"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "HTR3A",
+    "uniprot_id": "P46098",
+    "name": "5-hydroxytryptamine receptor 3A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "8AXD",
+      "8BL8",
+      "8BLA",
+      "8BLB"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IGHE",
+    "uniprot_id": "P01854",
+    "name": "Immunoglobulin heavy constant epsilon",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1F6A",
+      "1FP5",
+      "1G84",
+      "1O0V",
+      "2WQR",
+      "2Y7Q",
+      "3H9Y",
+      "3H9Z",
+      "3HA0",
+      "4EZM"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL12B",
+    "uniprot_id": "P29460",
+    "name": "Interleukin-12 subunit beta",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1F42",
+      "1F45",
+      "3D85",
+      "3D87",
+      "3DUH",
+      "3HMX",
+      "3QWR",
+      "4GRW",
+      "5MJ3",
+      "5MJ4"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL17A",
+    "uniprot_id": "Q16552",
+    "name": "Interleukin-17A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2VXS",
+      "4HR9",
+      "4HSA",
+      "4QHU",
+      "5HHV",
+      "5HHX",
+      "5HI3",
+      "5HI4",
+      "5HI5",
+      "5N7W"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL17RA",
+    "uniprot_id": "Q96F46",
+    "name": "Interleukin-17 receptor A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3JVF",
+      "4HSA",
+      "4NUX",
+      "5N9B",
+      "5NAN",
+      "7UWL",
+      "7UWM",
+      "7UWN",
+      "7ZAN"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL1B",
+    "uniprot_id": "P01584",
+    "name": "Interleukin-1 beta",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1HIB",
+      "1I1B",
+      "1IOB",
+      "1ITB",
+      "1L2H",
+      "1S0L",
+      "1T4Q",
+      "1TOO",
+      "1TP0",
+      "1TWE"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL1R1",
+    "uniprot_id": "P14778",
+    "name": "Interleukin-1 receptor type 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1G0Y",
+      "1IRA",
+      "1ITB",
+      "4DEP",
+      "4GAF"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL23A",
+    "uniprot_id": "Q9NPF7",
+    "name": "Interleukin-23 subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3D85",
+      "3D87",
+      "3DUH",
+      "3QWR",
+      "4GRW",
+      "5MJ3",
+      "5MJ4",
+      "5MXA",
+      "5MZV",
+      "5NJD"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL4R",
+    "uniprot_id": "P24394",
+    "name": "Interleukin-4 receptor subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1IAR",
+      "1IRS",
+      "3BPL",
+      "3BPN",
+      "3BPO",
+      "5E4E",
+      "6OEL",
+      "6WGL",
+      "8K4Q"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL5",
+    "uniprot_id": "P05113",
+    "name": "Interleukin-5",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1HUL",
+      "3QT2",
+      "3VA2",
+      "8TLD"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL5RA",
+    "uniprot_id": "Q01344",
+    "name": "Interleukin-5 receptor subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1OBX",
+      "1OBZ",
+      "3QT2",
+      "3VA2",
+      "6H41",
+      "8TLD"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "IL6R",
+    "uniprot_id": "P08887",
+    "name": "Interleukin-6 receptor subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1N26",
+      "1P9M",
+      "2ARW",
+      "5FUC",
+      "7DC8",
+      "8D82",
+      "8IOW",
+      "8QY5",
+      "8QY6"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "INPP1",
+    "uniprot_id": "P49441",
+    "name": "Inositol polyphosphate 1-phosphatase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "INSR",
+    "uniprot_id": "P06213",
+    "name": "Insulin receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1GAG",
+      "1I44",
+      "1IR3",
+      "1IRK",
+      "1P14",
+      "1RQQ",
+      "2AUH",
+      "2B4S",
+      "2HR7",
+      "2MFR"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "ITGA4",
+    "uniprot_id": "P13612",
+    "name": "Integrin alpha-4",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3V4P",
+      "3V4V",
+      "4HKC",
+      "5C7Z",
+      "5FPI"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "JAK1",
+    "uniprot_id": "P23458",
+    "name": "Tyrosine-protein kinase JAK1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3EYG",
+      "3EYH",
+      "4E4L",
+      "4E4N",
+      "4E5W",
+      "4EHZ",
+      "4EI4",
+      "4FK6",
+      "4GS0",
+      "4I5C"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "KCNH2",
+    "uniprot_id": "Q12809",
+    "name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BYW",
+      "1UJL",
+      "2L0W",
+      "2L1M",
+      "2L4R",
+      "2LE7",
+      "2N7G",
+      "4HP9",
+      "4HQA",
+      "5VA1"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "KCNJ11",
+    "uniprot_id": "Q14654",
+    "name": "ATP-sensitive inward rectifier potassium channel 11",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6C3O",
+      "6C3P",
+      "7S5T",
+      "7S5X",
+      "7S5Y",
+      "7S5Z",
+      "7S60",
+      "7S61"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "KCNJ8",
+    "uniprot_id": "Q15842",
+    "name": "ATP-sensitive inward rectifier potassium channel 8",
+    "organism": "Homo sapiens",
+    "pdb_ids": [],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "KDR",
+    "uniprot_id": "P35968",
+    "name": "Vascular endothelial growth factor receptor 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1VR2",
+      "1Y6A",
+      "1Y6B",
+      "1YWN",
+      "2M59",
+      "2MET",
+      "2MEU",
+      "2OH4",
+      "2P2H",
+      "2P2I"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "MAOA",
+    "uniprot_id": "P21397",
+    "name": "Amine oxidase [flavin-containing] A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2BXR",
+      "2BXS",
+      "2Z5X",
+      "2Z5Y"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "MAOB",
+    "uniprot_id": "P27338",
+    "name": "Amine oxidase [flavin-containing] B",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1GOS",
+      "1OJ9",
+      "1OJA",
+      "1OJC",
+      "1OJD",
+      "1S2Q",
+      "1S2Y",
+      "1S3B",
+      "1S3E",
+      "2BK3"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "MAP2K1",
+    "uniprot_id": "Q02750",
+    "name": "Dual specificity mitogen-activated protein kinase kinase 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1S9J",
+      "2P55",
+      "3DV3",
+      "3DY7",
+      "3E8N",
+      "3EQB",
+      "3EQC",
+      "3EQD",
+      "3EQF",
+      "3EQG"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "MGAM",
+    "uniprot_id": "O43451",
+    "name": "Maltase-glucoamylase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2QLY",
+      "2QMJ",
+      "3CTT",
+      "3L4T",
+      "3L4U",
+      "3L4V",
+      "3L4W",
+      "3L4X",
+      "3L4Y",
+      "3L4Z"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "MME",
+    "uniprot_id": "P08473",
+    "name": "Neprilysin",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1DMT",
+      "1R1H",
+      "1R1I",
+      "1R1J",
+      "1Y8J",
+      "2QPJ",
+      "2YB9",
+      "4CTH",
+      "5JMY",
+      "6GID"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "MPL",
+    "uniprot_id": "P40238",
+    "name": "Thrombopoietin receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "8G04"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "NPC1L1",
+    "uniprot_id": "Q9UHC9",
+    "name": "NPC1-like intracellular cholesterol transporter 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3QNT",
+      "7DF8",
+      "7DFW",
+      "7DFZ",
+      "7N4U",
+      "7N4V",
+      "7N4X"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "NR3C1",
+    "uniprot_id": "P04150",
+    "name": "Glucocorticoid receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1M2Z",
+      "1NHZ",
+      "1P93",
+      "3BQD",
+      "3CLD",
+      "3E7C",
+      "3H52",
+      "3K22",
+      "3K23",
+      "4CSJ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "NR3C2",
+    "uniprot_id": "P08235",
+    "name": "Mineralocorticoid receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1Y9R",
+      "1YA3",
+      "2A3I",
+      "2AA2",
+      "2AA5",
+      "2AA6",
+      "2AA7",
+      "2AAX",
+      "2AB2",
+      "2ABI"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "OPRM1",
+    "uniprot_id": "P35372",
+    "name": "Mu-type opioid receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "8EF5",
+      "8EF6",
+      "8EFB",
+      "8EFL",
+      "8EFO",
+      "8EFQ",
+      "8F7Q",
+      "8F7R",
+      "8K9K",
+      "8K9L"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "P2RY12",
+    "uniprot_id": "Q9H244",
+    "name": "P2Y purinoceptor 12",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "4NTJ",
+      "4PXZ",
+      "4PY0",
+      "7PP1",
+      "7XXI"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PARP1",
+    "uniprot_id": "P09874",
+    "name": "Poly [ADP-ribose] polymerase 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1UK0",
+      "1UK1",
+      "1WOK",
+      "2COK",
+      "2CR9",
+      "2CS2",
+      "2DMJ",
+      "2JVN",
+      "2L30",
+      "2L31"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PBP",
+    "uniprot_id": "P30086",
+    "name": "Phosphatidylethanolamine-binding protein 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BD9",
+      "1BEH",
+      "2L7W",
+      "2QYQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PCSK9",
+    "uniprot_id": "Q8NBP7",
+    "name": "Proprotein convertase subtilisin/kexin type 9",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2P4E",
+      "2PMW",
+      "2QTW",
+      "2W2M",
+      "2W2N",
+      "2W2O",
+      "2W2P",
+      "2W2Q",
+      "2XTJ",
+      "3BPS"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PDCD1",
+    "uniprot_id": "Q15116",
+    "name": "Programmed cell death protein 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2M2D",
+      "3RRQ",
+      "4ZQK",
+      "5B8C",
+      "5GGR",
+      "5GGS",
+      "5IUS",
+      "5JXE",
+      "5WT9",
+      "6HIG"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PDE3A",
+    "uniprot_id": "Q14432",
+    "name": "cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7EG0",
+      "7EG1",
+      "7EG4",
+      "7KWE",
+      "7L27",
+      "7L28",
+      "7L29",
+      "7LRC",
+      "7LRD"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PDE4D",
+    "uniprot_id": "Q08499",
+    "name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1E9K",
+      "1MKD",
+      "1OYN",
+      "1PTW",
+      "1Q9M",
+      "1TB7",
+      "1TBB",
+      "1XOM",
+      "1XON",
+      "1XOQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PLG",
+    "uniprot_id": "P00747",
+    "name": "Plasminogen",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1B2I",
+      "1BML",
+      "1BUI",
+      "1CEA",
+      "1CEB",
+      "1DDJ",
+      "1HPJ",
+      "1HPK",
+      "1I5K",
+      "1KI0"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PML",
+    "uniprot_id": "P29590",
+    "name": "Protein PML",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BOR",
+      "2MVW",
+      "2MWX",
+      "4WJN",
+      "4WJO",
+      "5YUF",
+      "6IMQ",
+      "6UYO",
+      "6UYP",
+      "6UYQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PPARA",
+    "uniprot_id": "Q07869",
+    "name": "Peroxisome proliferator-activated receptor alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1I7G",
+      "1K7L",
+      "1KKQ",
+      "2NPA",
+      "2P54",
+      "2REW",
+      "2ZNN",
+      "3ET1",
+      "3FEI",
+      "3G8I"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PPARG",
+    "uniprot_id": "P37231",
+    "name": "Peroxisome proliferator-activated receptor gamma",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1FM6",
+      "1FM9",
+      "1I7I",
+      "1K74",
+      "1KNU",
+      "1NYX",
+      "1PRG",
+      "1RDT",
+      "1WM0",
+      "1ZEO"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PTGS1",
+    "uniprot_id": "P23219",
+    "name": "Prostaglandin G/H synthase 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6Y3C"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PTGS2",
+    "uniprot_id": "P35354",
+    "name": "Prostaglandin G/H synthase 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5F19",
+      "5F1A",
+      "5IKQ",
+      "5IKR",
+      "5IKT",
+      "5IKV",
+      "5KIR"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "PTH1R",
+    "uniprot_id": "Q03431",
+    "name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BL1",
+      "3C4M",
+      "3H3G",
+      "3L2J",
+      "4Z8J",
+      "5EMB",
+      "6NBF",
+      "6NBH",
+      "6NBI",
+      "7UZO"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "RARA",
+    "uniprot_id": "P10276",
+    "name": "Retinoic acid receptor alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1DKF",
+      "1DSZ",
+      "3A9E",
+      "3KMR",
+      "3KMZ",
+      "4DQM",
+      "5K13",
+      "6XWG",
+      "7AOS",
+      "7APO"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "RRM1",
+    "uniprot_id": "P23921",
+    "name": "Ribonucleoside-diphosphate reductase large subunit",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2WGH",
+      "3HNC",
+      "3HND",
+      "3HNE",
+      "3HNF",
+      "4X3V",
+      "5D1Y",
+      "5TUS",
+      "6AUI",
+      "6L3R"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "RXRA",
+    "uniprot_id": "P19793",
+    "name": "Retinoic acid receptor RXR-alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BY4",
+      "1DSZ",
+      "1FBY",
+      "1FM6",
+      "1FM9",
+      "1G1U",
+      "1G5Y",
+      "1K74",
+      "1MV9",
+      "1MVC"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SCN1A",
+    "uniprot_id": "P35498",
+    "name": "Sodium channel protein type 1 subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7DTD"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SCN5A",
+    "uniprot_id": "Q14524",
+    "name": "Sodium channel protein type 5 subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2KBI",
+      "2L53",
+      "4DCK",
+      "4DJC",
+      "4JQ0",
+      "4OVN",
+      "5DBR",
+      "6LQA",
+      "6MUD",
+      "7DTC"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SCNN1A",
+    "uniprot_id": "P37088",
+    "name": "Epithelial sodium channel subunit alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2M3O",
+      "6BQN",
+      "6WTH"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SERPINC1",
+    "uniprot_id": "P01008",
+    "name": "Antithrombin-III",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1ANT",
+      "1ATH",
+      "1AZX",
+      "1BR8",
+      "1DZG",
+      "1DZH",
+      "1E03",
+      "1E04",
+      "1E05",
+      "1JVQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC12A1",
+    "uniprot_id": "Q13621",
+    "name": "Solute carrier family 12 member 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC12A3",
+    "uniprot_id": "P55017",
+    "name": "Solute carrier family 12 member 3",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7Y6I",
+      "7YG0",
+      "7YG1",
+      "8FHN",
+      "8FHO",
+      "8FHP",
+      "8FHQ",
+      "8FHR",
+      "8FHT"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC29A1",
+    "uniprot_id": "Q99808",
+    "name": "Equilibrative nucleoside transporter 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6OB6",
+      "6OB7",
+      "8TZI"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC5A2",
+    "uniprot_id": "P31639",
+    "name": "Sodium/glucose cotransporter 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7VSI",
+      "7YNJ",
+      "7YNK",
+      "8HB0",
+      "8HDH",
+      "8HEZ",
+      "8HG7",
+      "8HIN"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC6A2",
+    "uniprot_id": "P23975",
+    "name": "Sodium-dependent noradrenaline transporter",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "8HFE",
+      "8HFF",
+      "8HFG",
+      "8HFI",
+      "8HFL",
+      "8I3V",
+      "8WGR",
+      "8WGX",
+      "8WTU",
+      "8WTV"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC6A3",
+    "uniprot_id": "Q01959",
+    "name": "Sodium-dependent dopamine transporter",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "8VBY",
+      "8Y2C",
+      "8Y2D",
+      "8Y2E",
+      "8Y2F",
+      "8Y2G",
+      "9EO4"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SLC6A4",
+    "uniprot_id": "P31645",
+    "name": "Sodium-dependent serotonin transporter",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "5I6X",
+      "5I6Z",
+      "5I71",
+      "5I73",
+      "5I74",
+      "5I75",
+      "6AWN",
+      "6AWO",
+      "6AWP",
+      "6AWQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SMO",
+    "uniprot_id": "Q99835",
+    "name": "Protein smoothened",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "4JKV",
+      "4N4W",
+      "4O9R",
+      "4QIM",
+      "4QIN",
+      "5L7D",
+      "5L7I",
+      "5V56",
+      "5V57",
+      "6OT0"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SSTR2",
+    "uniprot_id": "P30874",
+    "name": "Somatostatin receptor type 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "7T10",
+      "7T11",
+      "7UL5",
+      "7WIC",
+      "7WIG",
+      "7WJ5",
+      "7XAT",
+      "7XAU",
+      "7XAV",
+      "7XMR"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "SV2A",
+    "uniprot_id": "Q7L0J3",
+    "name": "Synaptic vesicle glycoprotein 2A",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "4V11",
+      "8JLC",
+      "8JLE",
+      "8JLF",
+      "8JLG",
+      "8JLH",
+      "8JLI",
+      "8JS8",
+      "8JS9",
+      "8K77"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TACR1",
+    "uniprot_id": "P25103",
+    "name": "Substance-P receptor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2KS9",
+      "2KSA",
+      "2KSB",
+      "6E59",
+      "6HLL",
+      "6HLO",
+      "6HLP",
+      "7P00",
+      "7P02",
+      "7RMG"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "THRA",
+    "uniprot_id": "P10827",
+    "name": "Thyroid hormone receptor alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1NAV",
+      "2H77",
+      "2H79",
+      "3HZF",
+      "3ILZ",
+      "3JZB",
+      "4LNW",
+      "4LNX",
+      "7QDT",
+      "8RQO"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TLR9",
+    "uniprot_id": "Q9NR96",
+    "name": "Toll-like receptor 9",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "8AR3"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TNF",
+    "uniprot_id": "P01375",
+    "name": "Tumor necrosis factor",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1A8M",
+      "1TNF",
+      "2AZ5",
+      "2E7A",
+      "2TUN",
+      "2ZJC",
+      "2ZPX",
+      "3ALQ",
+      "3IT8",
+      "3L9J"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TNFSF11",
+    "uniprot_id": "O14788",
+    "name": "Tumor necrosis factor ligand superfamily member 11",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3URF",
+      "5BNQ"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TOP1",
+    "uniprot_id": "P11387",
+    "name": "DNA topoisomerase 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1A31",
+      "1A35",
+      "1A36",
+      "1EJ9",
+      "1K4S",
+      "1K4T",
+      "1LPQ",
+      "1NH3",
+      "1R49",
+      "1RR8"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TOP2A",
+    "uniprot_id": "P11388",
+    "name": "DNA topoisomerase 2-alpha",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1ZXM",
+      "1ZXN",
+      "4FM9",
+      "4R1F",
+      "5GWK",
+      "5NNE",
+      "6ZY5",
+      "6ZY6",
+      "6ZY7",
+      "6ZY8"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TPO",
+    "uniprot_id": "P07202",
+    "name": "Thyroid peroxidase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TUBB",
+    "uniprot_id": "P07437",
+    "name": "Tubulin beta chain",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "3QNZ",
+      "3QO0",
+      "5N5N",
+      "6I2I",
+      "6QUS",
+      "6QUY",
+      "6QVE",
+      "6QVJ",
+      "7TRG",
+      "7TTN"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "TYMS",
+    "uniprot_id": "P04818",
+    "name": "Thymidylate synthase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1HVY",
+      "1HW3",
+      "1HW4",
+      "1HZW",
+      "1I00",
+      "1JU6",
+      "1JUJ",
+      "1YPV",
+      "2ONB",
+      "2RD8"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "VEGFA",
+    "uniprot_id": "P15692",
+    "name": "Vascular endothelial growth factor A, long form",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1BJ1",
+      "1CZ8",
+      "1FLT",
+      "1KAT",
+      "1KMX",
+      "1MJV",
+      "1MKG",
+      "1MKK",
+      "1QTY",
+      "1TZH"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "VEGFR2",
+    "uniprot_id": "P35968",
+    "name": "Vascular endothelial growth factor receptor 2",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "1VR2",
+      "1Y6A",
+      "1Y6B",
+      "1YWN",
+      "2M59",
+      "2MET",
+      "2MEU",
+      "2OH4",
+      "2P2H",
+      "2P2I"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "VKORC1",
+    "uniprot_id": "Q9BQB6",
+    "name": "Vitamin K epoxide reductase complex subunit 1",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "6WV3",
+      "6WV4",
+      "6WV5",
+      "6WV6",
+      "6WV7",
+      "6WVH"
+    ],
+    "source": "uniprot"
+  },
+  {
+    "gene_name": "XDH",
+    "uniprot_id": "P47989",
+    "name": "Xanthine dehydrogenase/oxidase",
+    "organism": "Homo sapiens",
+    "pdb_ids": [
+      "2CKJ",
+      "2E1Q"
+    ],
+    "source": "uniprot"
+  }
+]

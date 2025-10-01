@@ -1,0 +1,117 @@
+{
+  "existing_ad_drugs": [
+    {
+      "name": "Donepezil",
+      "synonyms": ["Aricept", "E2020"],
+      "drugbank_id": "DB00843",
+      "exclude": true,
+      "mechanism": "Cholinesterase inhibitor",
+      "approval_date": "1996"
+    },
+    {
+      "name": "Rivastigmine",
+      "synonyms": ["Exelon", "ENA-713"],
+      "drugbank_id": "DB00989",
+      "exclude": true,
+      "mechanism": "Cholinesterase inhibitor",
+      "approval_date": "2000"
+    },
+    {
+      "name": "Galantamine",
+      "synonyms": ["Razadyne", "Reminyl"],
+      "drugbank_id": "DB00674",
+      "exclude": true,
+      "mechanism": "Cholinesterase inhibitor",
+      "approval_date": "2001"
+    },
+    {
+      "name": "Memantine",
+      "synonyms": ["Namenda", "Axura", "Ebixa"],
+      "drugbank_id": "DB01043",
+      "exclude": true,
+      "mechanism": "NMDA receptor antagonist",
+      "approval_date": "2003"
+    },
+    {
+      "name": "Aducanumab",
+      "synonyms": ["Aduhelm", "BIIB037"],
+      "drugbank_id": "DB15624",
+      "exclude": true,
+      "mechanism": "Anti-amyloid monoclonal antibody",
+      "approval_date": "2021"
+    },
+    {
+      "name": "Lecanemab",
+      "synonyms": ["Leqembi", "BAN2401"],
+      "drugbank_id": "DB17648",
+      "exclude": true,
+      "mechanism": "Anti-amyloid monoclonal antibody",
+      "approval_date": "2023"
+    },
+    {
+      "name": "Donanemab",
+      "synonyms": ["LY3002813"],
+      "drugbank_id": "DB18965",
+      "exclude": true,
+      "mechanism": "Anti-amyloid monoclonal antibody",
+      "approval_date": "2024"
+    },
+    {
+      "name": "Tacrine",
+      "synonyms": ["Cognex", "THA"],
+      "drugbank_id": "DB00382",
+      "exclude": true,
+      "mechanism": "Cholinesterase inhibitor",
+      "approval_date": "1993",
+      "status": "withdrawn"
+    },
+    {
+      "name": "Suvorexant",
+      "synonyms": ["Belsomra"],
+      "drugbank_id": "DB08883",
+      "exclude": true,
+      "mechanism": "Orexin receptor antagonist",
+      "indication": "Alzheimer's-related sleep disorders"
+    },
+    {
+      "name": "Brexpiprazole",
+      "synonyms": ["Rexulti"],
+      "drugbank_id": "DB09128",
+      "exclude": true,
+      "mechanism": "Atypical antipsychotic",
+      "indication": "Alzheimer's dementia agitation"
+    }
+  ],
+  "mesh_terms_to_exclude": [
+    "Alzheimer Disease/drug therapy",
+    "Cholinesterase Inhibitors/therapeutic use",
+    "NMDA Receptor Antagonists/therapeutic use",
+    "Dementia/drug therapy",
+    "Cognitive Dysfunction/drug therapy",
+    "Amyloid beta-Peptides/antagonists & inhibitors",
+    "Tau Proteins/antagonists & inhibitors",
+    "Donepezil/therapeutic use",
+    "Rivastigmine/therapeutic use",
+    "Galantamine/therapeutic use",
+    "Memantine/therapeutic use",
+    "Aducanumab/therapeutic use",
+    "Lecanemab/therapeutic use"
+  ],
+  "clinical_trial_keywords_to_exclude": [
+    "alzheimer",
+    "alzheimer's",
+    "dementia",
+    "cognitive impairment",
+    "mild cognitive impairment",
+    "MCI",
+    "AD",
+    "cholinesterase inhibitor",
+    "NMDA antagonist",
+    "anti-amyloid",
+    "tau protein",
+    "neurodegeneration"
+  ],
+  "exclusion_rationale": "These drugs are already approved or in late-stage trials specifically for Alzheimer's disease treatment. Drug repurposing should focus on identifying novel therapeutic applications for existing drugs rather than duplicating established treatments.",
+  "last_updated": "2024-09-29",
+  "version": "1.0"
+}

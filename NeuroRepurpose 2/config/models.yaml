@@ -1,0 +1,70 @@
+# ML Model Registry - Transparency for user
+models:
+  molecular_docking:
+    name: "NVIDIA BioNeMo DiffDock"
+    version: "latest"
+    type: "AI Molecular Docking"
+    endpoint: "https://health.api.nvidia.com/v1/biology/mit/diffdock"
+    description: "AI-powered molecular docking with diffusion models"
+    
+  conversational_ai:
+    name: "Anthropic Claude"
+    version: "claude-3-5-sonnet-20241022"
+    type: "Large Language Model"
+    description: "Advanced conversational AI for drug analysis and NLP"
+    
+  molecular_properties:
+    name: "RDKit"
+    version: "2024.03.5" 
+    type: "Rule-based Descriptors"
+    description: "Molecular informatics and property calculations"
+    
+  graph_analysis:
+    name: "EvidenceGraphBuilder"
+    version: "1.0.0"
+    type: "Heuristic Weighting"
+    description: "Knowledge graph construction with evidence-based weighting"
+    
+  ml_scoring:
+    name: "Gradient Boosting + Random Forest Ensemble"
+    version: "1.0.0"
+    type: "Supervised Machine Learning"
+    description: "Ensemble ML models for drug repurposing likelihood scoring"
+    algorithms:
+      - "Gradient Boosting Regressor (sklearn)"
+      - "Random Forest Regressor (sklearn)"
+    ensemble_method: "Weighted Average"
+    ensemble_weights:
+      gradient_boost: 0.6
+      random_forest: 0.4
+      
+  real_data_ml:
+    name: "Real Data ML (Clinical Trials + Publications)"
+    version: "1.0.0" 
+    type: "Supervised ML with Real Clinical Data"
+    description: "ML models trained on actual clinical trials and publications data"
+    data_sources:
+      - "ClinicalTrials.gov API v2"
+      - "PubMed API"
+      - "ChEMBL Database"
+      - "FDA Orange Book"
+    nlp_model: "spaCy (Free)"
+    features:
+      - "Clinical trial count and success rates"
+      - "Publication volume and recency"
+      - "NLP-extracted safety and efficacy mentions"
+      - "Alzheimer's disease relevance scoring"
+      - "CNS penetration evidence"
+
+api:
+  nvidia:
+    base_url: "https://health.api.nvidia.com"
+    timeout: 30
+  
+  pubmed:
+    base_url: "https://eutils.ncbi.nlm.nih.gov"
+    rate_limit: 3
+    
+  chembl:
+    base_url: "https://www.ebi.ac.uk/chembl"
+    version: "v33"

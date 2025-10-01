@@ -1,0 +1,2952 @@
+[
+  {
+    "name": "Lisinopril",
+    "class": "ACE Inhibitor",
+    "target": "ACE",
+    "source": "drugbank"
+  },
+  {
+    "name": "Atorvastatin",
+    "class": "Statin",
+    "target": "HMGCR",
+    "source": "drugbank"
+  },
+  {
+    "name": "Metformin",
+    "class": "Biguanide",
+    "target": "AMPK",
+    "source": "drugbank"
+  },
+  {
+    "name": "Amlodipine",
+    "class": "Calcium Channel Blocker",
+    "target": "CACNA1C",
+    "source": "drugbank"
+  },
+  {
+    "name": "Metoprolol",
+    "class": "Beta Blocker",
+    "target": "ADRB1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Omeprazole",
+    "class": "Proton Pump Inhibitor",
+    "target": "ATP4A",
+    "source": "drugbank"
+  },
+  {
+    "name": "Simvastatin",
+    "class": "Statin",
+    "target": "HMGCR",
+    "source": "drugbank"
+  },
+  {
+    "name": "Levothyroxine",
+    "class": "Thyroid Hormone",
+    "target": "THRA",
+    "source": "drugbank"
+  },
+  {
+    "name": "Azithromycin",
+    "class": "Macrolide Antibiotic",
+    "target": "23S rRNA",
+    "source": "drugbank"
+  },
+  {
+    "name": "Amoxicillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "drugbank"
+  },
+  {
+    "name": "Losartan",
+    "class": "ARB",
+    "target": "AGTR1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Albuterol",
+    "class": "Beta-2 Agonist",
+    "target": "ADRB2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Gabapentin",
+    "class": "Anticonvulsant",
+    "target": "CACNA2D1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Hydrochlorothiazide",
+    "class": "Thiazide Diuretic",
+    "target": "SLC12A3",
+    "source": "drugbank"
+  },
+  {
+    "name": "Sertraline",
+    "class": "SSRI",
+    "target": "SLC6A4",
+    "source": "drugbank"
+  },
+  {
+    "name": "Ibuprofen",
+    "class": "NSAID",
+    "target": "PTGS2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Furosemide",
+    "class": "Loop Diuretic",
+    "target": "SLC12A1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Clopidogrel",
+    "class": "Antiplatelet",
+    "target": "P2RY12",
+    "source": "drugbank"
+  },
+  {
+    "name": "Warfarin",
+    "class": "Anticoagulant",
+    "target": "VKORC1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Prednisone",
+    "class": "Corticosteroid",
+    "target": "NR3C1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Enalapril",
+    "class": "ACE Inhibitor",
+    "target": "ACE",
+    "source": "drugbank"
+  },
+  {
+    "name": "Ramipril",
+    "class": "ACE Inhibitor",
+    "target": "ACE",
+    "source": "drugbank"
+  },
+  {
+    "name": "Captopril",
+    "class": "ACE Inhibitor",
+    "target": "ACE",
+    "source": "drugbank"
+  },
+  {
+    "name": "Rosuvastatin",
+    "class": "Statin",
+    "target": "HMGCR",
+    "source": "drugbank"
+  },
+  {
+    "name": "Pravastatin",
+    "class": "Statin",
+    "target": "HMGCR",
+    "source": "drugbank"
+  },
+  {
+    "name": "Lovastatin",
+    "class": "Statin",
+    "target": "HMGCR",
+    "source": "drugbank"
+  },
+  {
+    "name": "Glipizide",
+    "class": "Sulfonylurea",
+    "target": "KCNJ11",
+    "source": "drugbank"
+  },
+  {
+    "name": "Pioglitazone",
+    "class": "Thiazolidinedione",
+    "target": "PPARG",
+    "source": "drugbank"
+  },
+  {
+    "name": "Sitagliptin",
+    "class": "DPP-4 Inhibitor",
+    "target": "DPP4",
+    "source": "drugbank"
+  },
+  {
+    "name": "Empagliflozin",
+    "class": "SGLT2 Inhibitor",
+    "target": "SLC5A2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Fluoxetine",
+    "class": "SSRI",
+    "target": "SLC6A4",
+    "source": "drugbank"
+  },
+  {
+    "name": "Escitalopram",
+    "class": "SSRI",
+    "target": "SLC6A4",
+    "source": "drugbank"
+  },
+  {
+    "name": "Venlafaxine",
+    "class": "SNRI",
+    "target": "SLC6A2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Duloxetine",
+    "class": "SNRI",
+    "target": "SLC6A2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Bupropion",
+    "class": "NDRI",
+    "target": "SLC6A3",
+    "source": "drugbank"
+  },
+  {
+    "name": "Quetiapine",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Olanzapine",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Risperidone",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Aripiprazole",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Tramadol",
+    "class": "Opioid",
+    "target": "OPRM1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Morphine",
+    "class": "Opioid",
+    "target": "OPRM1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Oxycodone",
+    "class": "Opioid",
+    "target": "OPRM1",
+    "source": "drugbank"
+  },
+  {
+    "name": "Celecoxib",
+    "class": "COX-2 Inhibitor",
+    "target": "PTGS2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Naproxen",
+    "class": "NSAID",
+    "target": "PTGS2",
+    "source": "drugbank"
+  },
+  {
+    "name": "Ciprofloxacin",
+    "class": "Fluoroquinolone",
+    "target": "TOP2A",
+    "source": "drugbank"
+  },
+  {
+    "name": "Levofloxacin",
+    "class": "Fluoroquinolone",
+    "target": "TOP2A",
+    "source": "drugbank"
+  },
+  {
+    "name": "Doxycycline",
+    "class": "Tetracycline",
+    "target": "16S rRNA",
+    "source": "drugbank"
+  },
+  {
+    "name": "Clarithromycin",
+    "class": "Macrolide",
+    "target": "23S rRNA",
+    "source": "drugbank"
+  },
+  {
+    "name": "Cephalexin",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "drugbank"
+  },
+  {
+    "name": "Aspirin",
+    "smiles": "",
+    "molecular_weight": "180.16",
+    "source": "pubchem"
+  },
+  {
+    "name": "Paracetamol",
+    "smiles": "",
+    "molecular_weight": "151.16",
+    "source": "pubchem"
+  },
+  {
+    "name": "Diphenhydramine",
+    "smiles": "",
+    "molecular_weight": "255.35",
+    "source": "pubchem"
+  },
+  {
+    "name": "Ranitidine",
+    "smiles": "",
+    "molecular_weight": "314.41",
+    "source": "pubchem"
+  },
+  {
+    "name": "Cetirizine",
+    "smiles": "",
+    "molecular_weight": "388.9",
+    "source": "pubchem"
+  },
+  {
+    "name": "Montelukast",
+    "smiles": "",
+    "molecular_weight": "586.2",
+    "source": "pubchem"
+  },
+  {
+    "name": "Tamsulosin",
+    "smiles": "",
+    "molecular_weight": "408.5",
+    "source": "pubchem"
+  },
+  {
+    "name": "Finasteride",
+    "smiles": "",
+    "molecular_weight": "372.5",
+    "source": "pubchem"
+  },
+  {
+    "name": "Sildenafil",
+    "smiles": "",
+    "molecular_weight": "474.6",
+    "source": "pubchem"
+  },
+  {
+    "name": "Tadalafil",
+    "smiles": "",
+    "molecular_weight": "389.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Alprazolam",
+    "smiles": "",
+    "molecular_weight": "308.8",
+    "source": "pubchem"
+  },
+  {
+    "name": "Lorazepam",
+    "smiles": "",
+    "molecular_weight": "321.2",
+    "source": "pubchem"
+  },
+  {
+    "name": "Diazepam",
+    "smiles": "",
+    "molecular_weight": "284.74",
+    "source": "pubchem"
+  },
+  {
+    "name": "Clonazepam",
+    "smiles": "",
+    "molecular_weight": "315.71",
+    "source": "pubchem"
+  },
+  {
+    "name": "Zolpidem",
+    "smiles": "",
+    "molecular_weight": "307.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Pantoprazole",
+    "smiles": "",
+    "molecular_weight": "383.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Esomeprazole",
+    "smiles": "",
+    "molecular_weight": "345.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Lansoprazole",
+    "smiles": "",
+    "molecular_weight": "369.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Rabeprazole",
+    "smiles": "",
+    "molecular_weight": "359.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Dexlansoprazole",
+    "smiles": "",
+    "molecular_weight": "369.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Carvedilol",
+    "smiles": "",
+    "molecular_weight": "406.5",
+    "source": "pubchem"
+  },
+  {
+    "name": "Bisoprolol",
+    "smiles": "",
+    "molecular_weight": "325.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Atenolol",
+    "smiles": "",
+    "molecular_weight": "266.34",
+    "source": "pubchem"
+  },
+  {
+    "name": "Propranolol",
+    "smiles": "",
+    "molecular_weight": "259.34",
+    "source": "pubchem"
+  },
+  {
+    "name": "Labetalol",
+    "smiles": "",
+    "molecular_weight": "328.4",
+    "source": "pubchem"
+  },
+  {
+    "name": "Valsartan",
+    "class": "Antihypertensives",
+    "source": "fda"
+  },
+  {
+    "name": "Irbesartan",
+    "class": "Antihypertensives",
+    "source": "fda"
+  },
+  {
+    "name": "Candesartan",
+    "class": "Antihypertensives",
+    "source": "fda"
+  },
+  {
+    "name": "Telmisartan",
+    "class": "Antihypertensives",
+    "source": "fda"
+  },
+  {
+    "name": "Olmesartan",
+    "class": "Antihypertensives",
+    "source": "fda"
+  },
+  {
+    "name": "Apixaban",
+    "class": "Anticoagulants",
+    "source": "fda"
+  },
+  {
+    "name": "Rivaroxaban",
+    "class": "Anticoagulants",
+    "source": "fda"
+  },
+  {
+    "name": "Dabigatran",
+    "class": "Anticoagulants",
+    "source": "fda"
+  },
+  {
+    "name": "Edoxaban",
+    "class": "Anticoagulants",
+    "source": "fda"
+  },
+  {
+    "name": "Enoxaparin",
+    "class": "Anticoagulants",
+    "source": "fda"
+  },
+  {
+    "name": "Formoterol",
+    "class": "Bronchodilators",
+    "source": "fda"
+  },
+  {
+    "name": "Salmeterol",
+    "class": "Bronchodilators",
+    "source": "fda"
+  },
+  {
+    "name": "Tiotropium",
+    "class": "Bronchodilators",
+    "source": "fda"
+  },
+  {
+    "name": "Ipratropium",
+    "class": "Bronchodilators",
+    "source": "fda"
+  },
+  {
+    "name": "Theophylline",
+    "class": "Bronchodilators",
+    "source": "fda"
+  },
+  {
+    "name": "Tacrolimus",
+    "class": "Immunosuppressants",
+    "source": "fda"
+  },
+  {
+    "name": "Cyclosporine",
+    "class": "Immunosuppressants",
+    "source": "fda"
+  },
+  {
+    "name": "Azathioprine",
+    "class": "Immunosuppressants",
+    "source": "fda"
+  },
+  {
+    "name": "Mycophenolate",
+    "class": "Immunosuppressants",
+    "source": "fda"
+  },
+  {
+    "name": "Sirolimus",
+    "class": "Immunosuppressants",
+    "source": "fda"
+  },
+  {
+    "name": "Doxorubicin",
+    "class": "Chemotherapy",
+    "source": "fda"
+  },
+  {
+    "name": "Cyclophosphamide",
+    "class": "Chemotherapy",
+    "source": "fda"
+  },
+  {
+    "name": "Methotrexate",
+    "class": "Chemotherapy",
+    "source": "fda"
+  },
+  {
+    "name": "Cisplatin",
+    "class": "Chemotherapy",
+    "source": "fda"
+  },
+  {
+    "name": "Paclitaxel",
+    "class": "Chemotherapy",
+    "source": "fda"
+  },
+  {
+    "name": "Acyclovir",
+    "class": "Antivirals",
+    "source": "fda"
+  },
+  {
+    "name": "Valacyclovir",
+    "class": "Antivirals",
+    "source": "fda"
+  },
+  {
+    "name": "Oseltamivir",
+    "class": "Antivirals",
+    "source": "fda"
+  },
+  {
+    "name": "Lamivudine",
+    "class": "Antivirals",
+    "source": "fda"
+  },
+  {
+    "name": "Tenofovir",
+    "class": "Antivirals",
+    "source": "fda"
+  },
+  {
+    "name": "Fluconazole",
+    "class": "Antifungals",
+    "source": "fda"
+  },
+  {
+    "name": "Itraconazole",
+    "class": "Antifungals",
+    "source": "fda"
+  },
+  {
+    "name": "Voriconazole",
+    "class": "Antifungals",
+    "source": "fda"
+  },
+  {
+    "name": "Terbinafine",
+    "class": "Antifungals",
+    "source": "fda"
+  },
+  {
+    "name": "Amphotericin B",
+    "class": "Antifungals",
+    "source": "fda"
+  },
+  {
+    "name": "Insulin",
+    "class": "Hormones",
+    "source": "fda"
+  },
+  {
+    "name": "Testosterone",
+    "class": "Hormones",
+    "source": "fda"
+  },
+  {
+    "name": "Estradiol",
+    "class": "Hormones",
+    "source": "fda"
+  },
+  {
+    "name": "Progesterone",
+    "class": "Hormones",
+    "source": "fda"
+  },
+  {
+    "name": "Hydrocortisone",
+    "class": "Hormones",
+    "source": "fda"
+  },
+  {
+    "name": "Loratadine",
+    "class": "Antihistamines",
+    "source": "fda"
+  },
+  {
+    "name": "Desloratadine",
+    "class": "Antihistamines",
+    "source": "fda"
+  },
+  {
+    "name": "Fexofenadine",
+    "class": "Antihistamines",
+    "source": "fda"
+  },
+  {
+    "name": "Chlorpheniramine",
+    "class": "Antihistamines",
+    "source": "fda"
+  },
+  {
+    "name": "Promethazine",
+    "class": "Antihistamines",
+    "source": "fda"
+  },
+  {
+    "name": "Cyclobenzaprine",
+    "class": "Muscle Relaxants",
+    "source": "fda"
+  },
+  {
+    "name": "Baclofen",
+    "class": "Muscle Relaxants",
+    "source": "fda"
+  },
+  {
+    "name": "Tizanidine",
+    "class": "Muscle Relaxants",
+    "source": "fda"
+  },
+  {
+    "name": "Methocarbamol",
+    "class": "Muscle Relaxants",
+    "source": "fda"
+  },
+  {
+    "name": "Carisoprodol",
+    "class": "Muscle Relaxants",
+    "source": "fda"
+  },
+  {
+    "name": "Diltiazem",
+    "class": "Calcium Channel Blocker",
+    "target": "CACNA1C",
+    "source": "curated"
+  },
+  {
+    "name": "Verapamil",
+    "class": "Calcium Channel Blocker",
+    "target": "CACNA1C",
+    "source": "curated"
+  },
+  {
+    "name": "Nifedipine",
+    "class": "Calcium Channel Blocker",
+    "target": "CACNA1C",
+    "source": "curated"
+  },
+  {
+    "name": "Nitroglycerin",
+    "class": "Nitrate",
+    "target": "GUCY1A1",
+    "source": "curated"
+  },
+  {
+    "name": "Isosorbide",
+    "class": "Nitrate",
+    "target": "GUCY1A1",
+    "source": "curated"
+  },
+  {
+    "name": "Hydralazine",
+    "class": "Vasodilator",
+    "target": "GUCY1A1",
+    "source": "curated"
+  },
+  {
+    "name": "Minoxidil",
+    "class": "Vasodilator",
+    "target": "KCNJ8",
+    "source": "curated"
+  },
+  {
+    "name": "Clonidine",
+    "class": "Alpha-2 Agonist",
+    "target": "ADRA2A",
+    "source": "curated"
+  },
+  {
+    "name": "Methyldopa",
+    "class": "Alpha-2 Agonist",
+    "target": "ADRA2A",
+    "source": "curated"
+  },
+  {
+    "name": "Prazosin",
+    "class": "Alpha Blocker",
+    "target": "ADRA1A",
+    "source": "curated"
+  },
+  {
+    "name": "Doxazosin",
+    "class": "Alpha Blocker",
+    "target": "ADRA1A",
+    "source": "curated"
+  },
+  {
+    "name": "Terazosin",
+    "class": "Alpha Blocker",
+    "target": "ADRA1A",
+    "source": "curated"
+  },
+  {
+    "name": "Spironolactone",
+    "class": "Aldosterone Antagonist",
+    "target": "NR3C2",
+    "source": "curated"
+  },
+  {
+    "name": "Eplerenone",
+    "class": "Aldosterone Antagonist",
+    "target": "NR3C2",
+    "source": "curated"
+  },
+  {
+    "name": "Amiloride",
+    "class": "Potassium-Sparing Diuretic",
+    "target": "SCNN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Triamterene",
+    "class": "Potassium-Sparing Diuretic",
+    "target": "SCNN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Bumetanide",
+    "class": "Loop Diuretic",
+    "target": "SLC12A1",
+    "source": "curated"
+  },
+  {
+    "name": "Torsemide",
+    "class": "Loop Diuretic",
+    "target": "SLC12A1",
+    "source": "curated"
+  },
+  {
+    "name": "Indapamide",
+    "class": "Thiazide-Like Diuretic",
+    "target": "SLC12A3",
+    "source": "curated"
+  },
+  {
+    "name": "Chlorthalidone",
+    "class": "Thiazide-Like Diuretic",
+    "target": "SLC12A3",
+    "source": "curated"
+  },
+  {
+    "name": "Digoxin",
+    "class": "Cardiac Glycoside",
+    "target": "ATP1A1",
+    "source": "curated"
+  },
+  {
+    "name": "Amiodarone",
+    "class": "Antiarrhythmic",
+    "target": "KCNH2",
+    "source": "curated"
+  },
+  {
+    "name": "Flecainide",
+    "class": "Antiarrhythmic",
+    "target": "SCN5A",
+    "source": "curated"
+  },
+  {
+    "name": "Sotalol",
+    "class": "Beta Blocker",
+    "target": "ADRB1",
+    "source": "curated"
+  },
+  {
+    "name": "Procainamide",
+    "class": "Antiarrhythmic",
+    "target": "SCN5A",
+    "source": "curated"
+  },
+  {
+    "name": "Quinidine",
+    "class": "Antiarrhythmic",
+    "target": "SCN5A",
+    "source": "curated"
+  },
+  {
+    "name": "Adenosine",
+    "class": "Antiarrhythmic",
+    "target": "ADORA1",
+    "source": "curated"
+  },
+  {
+    "name": "Ranolazine",
+    "class": "Antianginal",
+    "target": "SCN5A",
+    "source": "curated"
+  },
+  {
+    "name": "Ivabradine",
+    "class": "Heart Rate Control",
+    "target": "HCN4",
+    "source": "curated"
+  },
+  {
+    "name": "Sacubitril",
+    "class": "Neprilysin Inhibitor",
+    "target": "MME",
+    "source": "curated"
+  },
+  {
+    "name": "Ezetimibe",
+    "class": "Cholesterol Absorption Inhibitor",
+    "target": "NPC1L1",
+    "source": "curated"
+  },
+  {
+    "name": "Fenofibrate",
+    "class": "Fibrate",
+    "target": "PPARA",
+    "source": "curated"
+  },
+  {
+    "name": "Gemfibrozil",
+    "class": "Fibrate",
+    "target": "PPARA",
+    "source": "curated"
+  },
+  {
+    "name": "Evolocumab",
+    "class": "PCSK9 Inhibitor",
+    "target": "PCSK9",
+    "source": "curated"
+  },
+  {
+    "name": "Alirocumab",
+    "class": "PCSK9 Inhibitor",
+    "target": "PCSK9",
+    "source": "curated"
+  },
+  {
+    "name": "Icosapent",
+    "class": "Omega-3",
+    "target": "PPARA",
+    "source": "curated"
+  },
+  {
+    "name": "Niacin",
+    "class": "Vitamin",
+    "target": "HCAR2",
+    "source": "curated"
+  },
+  {
+    "name": "Colestipol",
+    "class": "Bile Acid Sequestrant",
+    "target": "BILE_ACIDS",
+    "source": "curated"
+  },
+  {
+    "name": "Colesevelam",
+    "class": "Bile Acid Sequestrant",
+    "target": "BILE_ACIDS",
+    "source": "curated"
+  },
+  {
+    "name": "Cholestyramine",
+    "class": "Bile Acid Sequestrant",
+    "target": "BILE_ACIDS",
+    "source": "curated"
+  },
+  {
+    "name": "Ticagrelor",
+    "class": "P2Y12 Inhibitor",
+    "target": "P2RY12",
+    "source": "curated"
+  },
+  {
+    "name": "Prasugrel",
+    "class": "P2Y12 Inhibitor",
+    "target": "P2RY12",
+    "source": "curated"
+  },
+  {
+    "name": "Vorapaxar",
+    "class": "PAR-1 Antagonist",
+    "target": "F2R",
+    "source": "curated"
+  },
+  {
+    "name": "Cilostazol",
+    "class": "Phosphodiesterase Inhibitor",
+    "target": "PDE3A",
+    "source": "curated"
+  },
+  {
+    "name": "Dipyridamole",
+    "class": "Antiplatelet",
+    "target": "SLC29A1",
+    "source": "curated"
+  },
+  {
+    "name": "Heparin",
+    "class": "Anticoagulant",
+    "target": "SERPINC1",
+    "source": "curated"
+  },
+  {
+    "name": "Fondaparinux",
+    "class": "Factor Xa Inhibitor",
+    "target": "F10",
+    "source": "curated"
+  },
+  {
+    "name": "Argatroban",
+    "class": "Direct Thrombin Inhibitor",
+    "target": "F2",
+    "source": "curated"
+  },
+  {
+    "name": "Bivalirudin",
+    "class": "Direct Thrombin Inhibitor",
+    "target": "F2",
+    "source": "curated"
+  },
+  {
+    "name": "Alteplase",
+    "class": "Thrombolytic",
+    "target": "PLG",
+    "source": "curated"
+  },
+  {
+    "name": "Levetiracetam",
+    "class": "Anticonvulsant",
+    "target": "SV2A",
+    "source": "curated"
+  },
+  {
+    "name": "Lamotrigine",
+    "class": "Anticonvulsant",
+    "target": "SCN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Valproate",
+    "class": "Anticonvulsant",
+    "target": "GABA",
+    "source": "curated"
+  },
+  {
+    "name": "Carbamazepine",
+    "class": "Anticonvulsant",
+    "target": "SCN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Oxcarbazepine",
+    "class": "Anticonvulsant",
+    "target": "SCN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Topiramate",
+    "class": "Anticonvulsant",
+    "target": "CA2",
+    "source": "curated"
+  },
+  {
+    "name": "Pregabalin",
+    "class": "Anticonvulsant",
+    "target": "CACNA2D1",
+    "source": "curated"
+  },
+  {
+    "name": "Phenytoin",
+    "class": "Anticonvulsant",
+    "target": "SCN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Ethosuximide",
+    "class": "Anticonvulsant",
+    "target": "CACNA1G",
+    "source": "curated"
+  },
+  {
+    "name": "Lacosamide",
+    "class": "Anticonvulsant",
+    "target": "SCN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Perampanel",
+    "class": "Anticonvulsant",
+    "target": "GRIA2",
+    "source": "curated"
+  },
+  {
+    "name": "Donepezil",
+    "class": "Cholinesterase Inhibitor",
+    "target": "ACHE",
+    "source": "curated"
+  },
+  {
+    "name": "Rivastigmine",
+    "class": "Cholinesterase Inhibitor",
+    "target": "ACHE",
+    "source": "curated"
+  },
+  {
+    "name": "Galantamine",
+    "class": "Cholinesterase Inhibitor",
+    "target": "ACHE",
+    "source": "curated"
+  },
+  {
+    "name": "Memantine",
+    "class": "NMDA Antagonist",
+    "target": "GRIN1",
+    "source": "curated"
+  },
+  {
+    "name": "Levodopa",
+    "class": "Dopamine Precursor",
+    "target": "DDC",
+    "source": "curated"
+  },
+  {
+    "name": "Carbidopa",
+    "class": "Dopa Decarboxylase Inhibitor",
+    "target": "DDC",
+    "source": "curated"
+  },
+  {
+    "name": "Pramipexole",
+    "class": "Dopamine Agonist",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Ropinirole",
+    "class": "Dopamine Agonist",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Rotigotine",
+    "class": "Dopamine Agonist",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Rasagiline",
+    "class": "MAO-B Inhibitor",
+    "target": "MAOB",
+    "source": "curated"
+  },
+  {
+    "name": "Selegiline",
+    "class": "MAO-B Inhibitor",
+    "target": "MAOB",
+    "source": "curated"
+  },
+  {
+    "name": "Entacapone",
+    "class": "COMT Inhibitor",
+    "target": "COMT",
+    "source": "curated"
+  },
+  {
+    "name": "Tolcapone",
+    "class": "COMT Inhibitor",
+    "target": "COMT",
+    "source": "curated"
+  },
+  {
+    "name": "Amantadine",
+    "class": "NMDA Antagonist",
+    "target": "GRIN1",
+    "source": "curated"
+  },
+  {
+    "name": "Lithium",
+    "class": "Mood Stabilizer",
+    "target": "INPP1",
+    "source": "curated"
+  },
+  {
+    "name": "Divalproex",
+    "class": "Mood Stabilizer",
+    "target": "GABA",
+    "source": "curated"
+  },
+  {
+    "name": "Lamotrigine",
+    "class": "Mood Stabilizer",
+    "target": "SCN1A",
+    "source": "curated"
+  },
+  {
+    "name": "Lurasidone",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Ziprasidone",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Paliperidone",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Asenapine",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Iloperidone",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Cariprazine",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD3",
+    "source": "curated"
+  },
+  {
+    "name": "Brexpiprazole",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Clozapine",
+    "class": "Atypical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Haloperidol",
+    "class": "Typical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Chlorpromazine",
+    "class": "Typical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Fluphenazine",
+    "class": "Typical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Perphenazine",
+    "class": "Typical Antipsychotic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Paroxetine",
+    "class": "SSRI",
+    "target": "SLC6A4",
+    "source": "curated"
+  },
+  {
+    "name": "Citalopram",
+    "class": "SSRI",
+    "target": "SLC6A4",
+    "source": "curated"
+  },
+  {
+    "name": "Fluvoxamine",
+    "class": "SSRI",
+    "target": "SLC6A4",
+    "source": "curated"
+  },
+  {
+    "name": "Desvenlafaxine",
+    "class": "SNRI",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Levomilnacipran",
+    "class": "SNRI",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Milnacipran",
+    "class": "SNRI",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Mirtazapine",
+    "class": "TeCA",
+    "target": "HTR2A",
+    "source": "curated"
+  },
+  {
+    "name": "Trazodone",
+    "class": "SARI",
+    "target": "SLC6A4",
+    "source": "curated"
+  },
+  {
+    "name": "Nefazodone",
+    "class": "SARI",
+    "target": "SLC6A4",
+    "source": "curated"
+  },
+  {
+    "name": "Amitriptyline",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Nortriptyline",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Imipramine",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Desipramine",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Doxepin",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Clomipramine",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Trimipramine",
+    "class": "TCA",
+    "target": "SLC6A2",
+    "source": "curated"
+  },
+  {
+    "name": "Phenelzine",
+    "class": "MAOI",
+    "target": "MAOA",
+    "source": "curated"
+  },
+  {
+    "name": "Tranylcypromine",
+    "class": "MAOI",
+    "target": "MAOA",
+    "source": "curated"
+  },
+  {
+    "name": "Isocarboxazid",
+    "class": "MAOI",
+    "target": "MAOA",
+    "source": "curated"
+  },
+  {
+    "name": "Selegiline",
+    "class": "MAOI",
+    "target": "MAOB",
+    "source": "curated"
+  },
+  {
+    "name": "Glyburide",
+    "class": "Sulfonylurea",
+    "target": "KCNJ11",
+    "source": "curated"
+  },
+  {
+    "name": "Glimepiride",
+    "class": "Sulfonylurea",
+    "target": "KCNJ11",
+    "source": "curated"
+  },
+  {
+    "name": "Gliclazide",
+    "class": "Sulfonylurea",
+    "target": "KCNJ11",
+    "source": "curated"
+  },
+  {
+    "name": "Repaglinide",
+    "class": "Meglitinide",
+    "target": "KCNJ11",
+    "source": "curated"
+  },
+  {
+    "name": "Nateglinide",
+    "class": "Meglitinide",
+    "target": "KCNJ11",
+    "source": "curated"
+  },
+  {
+    "name": "Rosiglitazone",
+    "class": "TZD",
+    "target": "PPARG",
+    "source": "curated"
+  },
+  {
+    "name": "Alogliptin",
+    "class": "DPP-4 Inhibitor",
+    "target": "DPP4",
+    "source": "curated"
+  },
+  {
+    "name": "Saxagliptin",
+    "class": "DPP-4 Inhibitor",
+    "target": "DPP4",
+    "source": "curated"
+  },
+  {
+    "name": "Linagliptin",
+    "class": "DPP-4 Inhibitor",
+    "target": "DPP4",
+    "source": "curated"
+  },
+  {
+    "name": "Canagliflozin",
+    "class": "SGLT2 Inhibitor",
+    "target": "SLC5A2",
+    "source": "curated"
+  },
+  {
+    "name": "Dapagliflozin",
+    "class": "SGLT2 Inhibitor",
+    "target": "SLC5A2",
+    "source": "curated"
+  },
+  {
+    "name": "Ertugliflozin",
+    "class": "SGLT2 Inhibitor",
+    "target": "SLC5A2",
+    "source": "curated"
+  },
+  {
+    "name": "Exenatide",
+    "class": "GLP-1 Agonist",
+    "target": "GLP1R",
+    "source": "curated"
+  },
+  {
+    "name": "Liraglutide",
+    "class": "GLP-1 Agonist",
+    "target": "GLP1R",
+    "source": "curated"
+  },
+  {
+    "name": "Dulaglutide",
+    "class": "GLP-1 Agonist",
+    "target": "GLP1R",
+    "source": "curated"
+  },
+  {
+    "name": "Semaglutide",
+    "class": "GLP-1 Agonist",
+    "target": "GLP1R",
+    "source": "curated"
+  },
+  {
+    "name": "Tirzepatide",
+    "class": "GIP/GLP-1 Agonist",
+    "target": "GLP1R",
+    "source": "curated"
+  },
+  {
+    "name": "Pramlintide",
+    "class": "Amylin Analog",
+    "target": "CALCR",
+    "source": "curated"
+  },
+  {
+    "name": "Acarbose",
+    "class": "Alpha-Glucosidase Inhibitor",
+    "target": "MGAM",
+    "source": "curated"
+  },
+  {
+    "name": "Miglitol",
+    "class": "Alpha-Glucosidase Inhibitor",
+    "target": "MGAM",
+    "source": "curated"
+  },
+  {
+    "name": "Bromocriptine",
+    "class": "Dopamine Agonist",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Colesevelam",
+    "class": "Bile Acid Sequestrant",
+    "target": "BILE_ACIDS",
+    "source": "curated"
+  },
+  {
+    "name": "Insulin Glargine",
+    "class": "Long-Acting Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Insulin Detemir",
+    "class": "Long-Acting Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Insulin Degludec",
+    "class": "Ultra-Long Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Insulin Aspart",
+    "class": "Rapid-Acting Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Insulin Lispro",
+    "class": "Rapid-Acting Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Insulin Glulisine",
+    "class": "Rapid-Acting Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "NPH Insulin",
+    "class": "Intermediate Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Regular Insulin",
+    "class": "Short-Acting Insulin",
+    "target": "INSR",
+    "source": "curated"
+  },
+  {
+    "name": "Levothyroxine",
+    "class": "Thyroid Hormone",
+    "target": "THRA",
+    "source": "curated"
+  },
+  {
+    "name": "Liothyronine",
+    "class": "Thyroid Hormone",
+    "target": "THRA",
+    "source": "curated"
+  },
+  {
+    "name": "Methimazole",
+    "class": "Antithyroid",
+    "target": "TPO",
+    "source": "curated"
+  },
+  {
+    "name": "Propylthiouracil",
+    "class": "Antithyroid",
+    "target": "TPO",
+    "source": "curated"
+  },
+  {
+    "name": "Alendronate",
+    "class": "Bisphosphonate",
+    "target": "FDPS",
+    "source": "curated"
+  },
+  {
+    "name": "Risedronate",
+    "class": "Bisphosphonate",
+    "target": "FDPS",
+    "source": "curated"
+  },
+  {
+    "name": "Ibandronate",
+    "class": "Bisphosphonate",
+    "target": "FDPS",
+    "source": "curated"
+  },
+  {
+    "name": "Zoledronic Acid",
+    "class": "Bisphosphonate",
+    "target": "FDPS",
+    "source": "curated"
+  },
+  {
+    "name": "Denosumab",
+    "class": "RANKL Inhibitor",
+    "target": "TNFSF11",
+    "source": "curated"
+  },
+  {
+    "name": "Teriparatide",
+    "class": "PTH Analog",
+    "target": "PTH1R",
+    "source": "curated"
+  },
+  {
+    "name": "Raloxifene",
+    "class": "SERM",
+    "target": "ESR1",
+    "source": "curated"
+  },
+  {
+    "name": "Tamoxifen",
+    "class": "SERM",
+    "target": "ESR1",
+    "source": "curated"
+  },
+  {
+    "name": "Fulvestrant",
+    "class": "SERD",
+    "target": "ESR1",
+    "source": "curated"
+  },
+  {
+    "name": "Anastrozole",
+    "class": "Aromatase Inhibitor",
+    "target": "CYP19A1",
+    "source": "curated"
+  },
+  {
+    "name": "Letrozole",
+    "class": "Aromatase Inhibitor",
+    "target": "CYP19A1",
+    "source": "curated"
+  },
+  {
+    "name": "Exemestane",
+    "class": "Aromatase Inhibitor",
+    "target": "CYP19A1",
+    "source": "curated"
+  },
+  {
+    "name": "Bicalutamide",
+    "class": "Antiandrogen",
+    "target": "AR",
+    "source": "curated"
+  },
+  {
+    "name": "Flutamide",
+    "class": "Antiandrogen",
+    "target": "AR",
+    "source": "curated"
+  },
+  {
+    "name": "Enzalutamide",
+    "class": "Antiandrogen",
+    "target": "AR",
+    "source": "curated"
+  },
+  {
+    "name": "Abiraterone",
+    "class": "CYP17 Inhibitor",
+    "target": "CYP17A1",
+    "source": "curated"
+  },
+  {
+    "name": "Metoclopramide",
+    "class": "Prokinetic",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Ondansetron",
+    "class": "5-HT3 Antagonist",
+    "target": "HTR3A",
+    "source": "curated"
+  },
+  {
+    "name": "Granisetron",
+    "class": "5-HT3 Antagonist",
+    "target": "HTR3A",
+    "source": "curated"
+  },
+  {
+    "name": "Dolasetron",
+    "class": "5-HT3 Antagonist",
+    "target": "HTR3A",
+    "source": "curated"
+  },
+  {
+    "name": "Palonosetron",
+    "class": "5-HT3 Antagonist",
+    "target": "HTR3A",
+    "source": "curated"
+  },
+  {
+    "name": "Aprepitant",
+    "class": "NK1 Antagonist",
+    "target": "TACR1",
+    "source": "curated"
+  },
+  {
+    "name": "Rolapitant",
+    "class": "NK1 Antagonist",
+    "target": "TACR1",
+    "source": "curated"
+  },
+  {
+    "name": "Prochlorperazine",
+    "class": "Phenothiazine",
+    "target": "DRD2",
+    "source": "curated"
+  },
+  {
+    "name": "Promethazine",
+    "class": "Phenothiazine",
+    "target": "HRH1",
+    "source": "curated"
+  },
+  {
+    "name": "Bismuth Subsalicylate",
+    "class": "Antidiarrheal",
+    "target": "PTGS1",
+    "source": "curated"
+  },
+  {
+    "name": "Loperamide",
+    "class": "Antidiarrheal",
+    "target": "OPRM1",
+    "source": "curated"
+  },
+  {
+    "name": "Diphenoxylate",
+    "class": "Antidiarrheal",
+    "target": "OPRM1",
+    "source": "curated"
+  },
+  {
+    "name": "Rifaximin",
+    "class": "Antibiotic",
+    "target": "RNAP",
+    "source": "curated"
+  },
+  {
+    "name": "Mesalamine",
+    "class": "Aminosalicylate",
+    "target": "PPARG",
+    "source": "curated"
+  },
+  {
+    "name": "Sulfasalazine",
+    "class": "Aminosalicylate",
+    "target": "PPARG",
+    "source": "curated"
+  },
+  {
+    "name": "Balsalazide",
+    "class": "Aminosalicylate",
+    "target": "PPARG",
+    "source": "curated"
+  },
+  {
+    "name": "Budesonide",
+    "class": "Corticosteroid",
+    "target": "NR3C1",
+    "source": "curated"
+  },
+  {
+    "name": "Infliximab",
+    "class": "TNF Inhibitor",
+    "target": "TNF",
+    "source": "curated"
+  },
+  {
+    "name": "Adalimumab",
+    "class": "TNF Inhibitor",
+    "target": "TNF",
+    "source": "curated"
+  },
+  {
+    "name": "Certolizumab",
+    "class": "TNF Inhibitor",
+    "target": "TNF",
+    "source": "curated"
+  },
+  {
+    "name": "Golimumab",
+    "class": "TNF Inhibitor",
+    "target": "TNF",
+    "source": "curated"
+  },
+  {
+    "name": "Vedolizumab",
+    "class": "Integrin Inhibitor",
+    "target": "ITGA4",
+    "source": "curated"
+  },
+  {
+    "name": "Ustekinumab",
+    "class": "IL-12/23 Inhibitor",
+    "target": "IL12B",
+    "source": "curated"
+  },
+  {
+    "name": "Tofacitinib",
+    "class": "JAK Inhibitor",
+    "target": "JAK1",
+    "source": "curated"
+  },
+  {
+    "name": "Polyethylene Glycol",
+    "class": "Laxative",
+    "target": "OSMOTIC",
+    "source": "curated"
+  },
+  {
+    "name": "Lactulose",
+    "class": "Laxative",
+    "target": "OSMOTIC",
+    "source": "curated"
+  },
+  {
+    "name": "Bisacodyl",
+    "class": "Stimulant Laxative",
+    "target": "ENS",
+    "source": "curated"
+  },
+  {
+    "name": "Senna",
+    "class": "Stimulant Laxative",
+    "target": "ENS",
+    "source": "curated"
+  },
+  {
+    "name": "Docusate",
+    "class": "Stool Softener",
+    "target": "SURFACTANT",
+    "source": "curated"
+  },
+  {
+    "name": "Lubiprostone",
+    "class": "Chloride Channel Activator",
+    "target": "CLCN2",
+    "source": "curated"
+  },
+  {
+    "name": "Montelukast",
+    "class": "Leukotriene Antagonist",
+    "target": "CYSLTR1",
+    "source": "curated"
+  },
+  {
+    "name": "Zafirlukast",
+    "class": "Leukotriene Antagonist",
+    "target": "CYSLTR1",
+    "source": "curated"
+  },
+  {
+    "name": "Zileuton",
+    "class": "5-LOX Inhibitor",
+    "target": "ALOX5",
+    "source": "curated"
+  },
+  {
+    "name": "Cromolyn",
+    "class": "Mast Cell Stabilizer",
+    "target": "MAST_CELLS",
+    "source": "curated"
+  },
+  {
+    "name": "Nedocromil",
+    "class": "Mast Cell Stabilizer",
+    "target": "MAST_CELLS",
+    "source": "curated"
+  },
+  {
+    "name": "Fluticasone",
+    "class": "Inhaled Corticosteroid",
+    "target": "NR3C1",
+    "source": "curated"
+  },
+  {
+    "name": "Budesonide",
+    "class": "Inhaled Corticosteroid",
+    "target": "NR3C1",
+    "source": "curated"
+  },
+  {
+    "name": "Beclomethasone",
+    "class": "Inhaled Corticosteroid",
+    "target": "NR3C1",
+    "source": "curated"
+  },
+  {
+    "name": "Mometasone",
+    "class": "Inhaled Corticosteroid",
+    "target": "NR3C1",
+    "source": "curated"
+  },
+  {
+    "name": "Ciclesonide",
+    "class": "Inhaled Corticosteroid",
+    "target": "NR3C1",
+    "source": "curated"
+  },
+  {
+    "name": "Vilanterol",
+    "class": "LABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Indacaterol",
+    "class": "LABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Olodaterol",
+    "class": "LABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Arformoterol",
+    "class": "LABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Levalbuterol",
+    "class": "SABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Pirbuterol",
+    "class": "SABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Terbutaline",
+    "class": "SABA",
+    "target": "ADRB2",
+    "source": "curated"
+  },
+  {
+    "name": "Umeclidinium",
+    "class": "LAMA",
+    "target": "CHRM3",
+    "source": "curated"
+  },
+  {
+    "name": "Glycopyrrolate",
+    "class": "LAMA",
+    "target": "CHRM3",
+    "source": "curated"
+  },
+  {
+    "name": "Aclidinium",
+    "class": "LAMA",
+    "target": "CHRM3",
+    "source": "curated"
+  },
+  {
+    "name": "Revefenacin",
+    "class": "LAMA",
+    "target": "CHRM3",
+    "source": "curated"
+  },
+  {
+    "name": "Roflumilast",
+    "class": "PDE4 Inhibitor",
+    "target": "PDE4D",
+    "source": "curated"
+  },
+  {
+    "name": "Benralizumab",
+    "class": "IL-5 Antagonist",
+    "target": "IL5RA",
+    "source": "curated"
+  },
+  {
+    "name": "Mepolizumab",
+    "class": "IL-5 Antagonist",
+    "target": "IL5",
+    "source": "curated"
+  },
+  {
+    "name": "Reslizumab",
+    "class": "IL-5 Antagonist",
+    "target": "IL5",
+    "source": "curated"
+  },
+  {
+    "name": "Dupilumab",
+    "class": "IL-4 Antagonist",
+    "target": "IL4R",
+    "source": "curated"
+  },
+  {
+    "name": "Omalizumab",
+    "class": "IgE Inhibitor",
+    "target": "IGHE",
+    "source": "curated"
+  },
+  {
+    "name": "Guaifenesin",
+    "class": "Expectorant",
+    "target": "MUCOLYTIC",
+    "source": "curated"
+  },
+  {
+    "name": "Dextromethorphan",
+    "class": "Antitussive",
+    "target": "OPRM1",
+    "source": "curated"
+  },
+  {
+    "name": "Codeine",
+    "class": "Antitussive",
+    "target": "OPRM1",
+    "source": "curated"
+  },
+  {
+    "name": "Penicillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Ampicillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Piperacillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Ticarcillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Nafcillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Oxacillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Dicloxacillin",
+    "class": "Penicillin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Cefazolin",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Cefuroxime",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Ceftriaxone",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Cefepime",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Ceftaroline",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Cefiderocol",
+    "class": "Cephalosporin",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Aztreonam",
+    "class": "Monobactam",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Imipenem",
+    "class": "Carbapenem",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Meropenem",
+    "class": "Carbapenem",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Ertapenem",
+    "class": "Carbapenem",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Doripenem",
+    "class": "Carbapenem",
+    "target": "PBP",
+    "source": "curated"
+  },
+  {
+    "name": "Vancomycin",
+    "class": "Glycopeptide",
+    "target": "CELL_WALL",
+    "source": "curated"
+  },
+  {
+    "name": "Teicoplanin",
+    "class": "Glycopeptide",
+    "target": "CELL_WALL",
+    "source": "curated"
+  },
+  {
+    "name": "Dalbavancin",
+    "class": "Lipoglycopeptide",
+    "target": "CELL_WALL",
+    "source": "curated"
+  },
+  {
+    "name": "Oritavancin",
+    "class": "Lipoglycopeptide",
+    "target": "CELL_WALL",
+    "source": "curated"
+  },
+  {
+    "name": "Telavancin",
+    "class": "Lipoglycopeptide",
+    "target": "CELL_WALL",
+    "source": "curated"
+  },
+  {
+    "name": "Linezolid",
+    "class": "Oxazolidinone",
+    "target": "23S_rRNA",
+    "source": "curated"
+  },
+  {
+    "name": "Tedizolid",
+    "class": "Oxazolidinone",
+    "target": "23S_rRNA",
+    "source": "curated"
+  },
+  {
+    "name": "Daptomycin",
+    "class": "Lipopeptide",
+    "target": "CELL_MEMBRANE",
+    "source": "curated"
+  },
+  {
+    "name": "Quinupristin",
+    "class": "Streptogramin",
+    "target": "23S_rRNA",
+    "source": "curated"
+  },
+  {
+    "name": "Tigecycline",
+    "class": "Glycylcycline",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Eravacycline",
+    "class": "Fluorocycline",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Minocycline",
+    "class": "Tetracycline",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Gentamicin",
+    "class": "Aminoglycoside",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Tobramycin",
+    "class": "Aminoglycoside",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Amikacin",
+    "class": "Aminoglycoside",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Plazomicin",
+    "class": "Aminoglycoside",
+    "target": "30S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Erythromycin",
+    "class": "Macrolide",
+    "target": "50S_RIBOSOME",
+    "source": "curated"
+  },
+  {
+    "name": "Moxifloxacin",
+    "class": "Fluoroquinolone",
+    "target": "DNA_GYRASE",
+    "source": "curated"
+  },
+  {
+    "name": "Delafloxacin",
+    "class": "Fluoroquinolone",
+    "target": "DNA_GYRASE",
+    "source": "curated"
+  },
+  {
+    "name": "Trimethoprim",
+    "class": "Dihydrofolate Reductase Inhibitor",
+    "target": "DHFR",
+    "source": "curated"
+  },
+  {
+    "name": "Sulfamethoxazole",
+    "class": "Sulfonamide",
+    "target": "DHPS",
+    "source": "curated"
+  },
+  {
+    "name": "Nitrofurantoin",
+    "class": "Nitrofuran",
+    "target": "DNA",
+    "source": "curated"
+  },
+  {
+    "name": "Fluorouracil",
+    "class": "Antimetabolite",
+    "target": "TYMS",
+    "source": "curated"
+  },
+  {
+    "name": "Capecitabine",
+    "class": "Antimetabolite",
+    "target": "TYMS",
+    "source": "curated"
+  },
+  {
+    "name": "Gemcitabine",
+    "class": "Antimetabolite",
+    "target": "RRM1",
+    "source": "curated"
+  },
+  {
+    "name": "Cytarabine",
+    "class": "Antimetabolite",
+    "target": "RRM1",
+    "source": "curated"
+  },
+  {
+    "name": "Pemetrexed",
+    "class": "Antifolate",
+    "target": "TYMS",
+    "source": "curated"
+  },
+  {
+    "name": "Vincristine",
+    "class": "Vinca Alkaloid",
+    "target": "TUBB",
+    "source": "curated"
+  },
+  {
+    "name": "Vinblastine",
+    "class": "Vinca Alkaloid",
+    "target": "TUBB",
+    "source": "curated"
+  },
+  {
+    "name": "Vinorelbine",
+    "class": "Vinca Alkaloid",
+    "target": "TUBB",
+    "source": "curated"
+  },
+  {
+    "name": "Docetaxel",
+    "class": "Taxane",
+    "target": "TUBB",
+    "source": "curated"
+  },
+  {
+    "name": "Cabazitaxel",
+    "class": "Taxane",
+    "target": "TUBB",
+    "source": "curated"
+  },
+  {
+    "name": "Etoposide",
+    "class": "Topoisomerase Inhibitor",
+    "target": "TOP2A",
+    "source": "curated"
+  },
+  {
+    "name": "Teniposide",
+    "class": "Topoisomerase Inhibitor",
+    "target": "TOP2A",
+    "source": "curated"
+  },
+  {
+    "name": "Irinotecan",
+    "class": "Topoisomerase Inhibitor",
+    "target": "TOP1",
+    "source": "curated"
+  },
+  {
+    "name": "Topotecan",
+    "class": "Topoisomerase Inhibitor",
+    "target": "TOP1",
+    "source": "curated"
+  },
+  {
+    "name": "Bleomycin",
+    "class": "Antitumor Antibiotic",
+    "target": "DNA",
+    "source": "curated"
+  },
+  {
+    "name": "Daunorubicin",
+    "class": "Anthracycline",
+    "target": "TOP2A",
+    "source": "curated"
+  },
+  {
+    "name": "Epirubicin",
+    "class": "Anthracycline",
+    "target": "TOP2A",
+    "source": "curated"
+  },
+  {
+    "name": "Idarubicin",
+    "class": "Anthracycline",
+    "target": "TOP2A",
+    "source": "curated"
+  },
+  {
+    "name": "Mitoxantrone",
+    "class": "Anthracenedione",
+    "target": "TOP2A",
+    "source": "curated"
+  },
+  {
+    "name": "Carboplatin",
+    "class": "Platinum",
+    "target": "DNA",
+    "source": "curated"
+  },
+  {
+    "name": "Oxaliplatin",
+    "class": "Platinum",
+    "target": "DNA",
+    "source": "curated"
+  },
+  {
+    "name": "Imatinib",
+    "class": "TKI",
+    "target": "BCR-ABL1",
+    "source": "curated"
+  },
+  {
+    "name": "Dasatinib",
+    "class": "TKI",
+    "target": "BCR-ABL1",
+    "source": "curated"
+  },
+  {
+    "name": "Nilotinib",
+    "class": "TKI",
+    "target": "BCR-ABL1",
+    "source": "curated"
+  },
+  {
+    "name": "Bosutinib",
+    "class": "TKI",
+    "target": "BCR-ABL1",
+    "source": "curated"
+  },
+  {
+    "name": "Ponatinib",
+    "class": "TKI",
+    "target": "BCR-ABL1",
+    "source": "curated"
+  },
+  {
+    "name": "Erlotinib",
+    "class": "EGFR Inhibitor",
+    "target": "EGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Gefitinib",
+    "class": "EGFR Inhibitor",
+    "target": "EGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Afatinib",
+    "class": "EGFR Inhibitor",
+    "target": "EGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Osimertinib",
+    "class": "EGFR Inhibitor",
+    "target": "EGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Methotrexate",
+    "class": "DMARD",
+    "target": "DHFR",
+    "source": "curated"
+  },
+  {
+    "name": "Hydroxychloroquine",
+    "class": "Antimalarial",
+    "target": "TLR9",
+    "source": "curated"
+  },
+  {
+    "name": "Sulfasalazine",
+    "class": "DMARD",
+    "target": "PPARG",
+    "source": "curated"
+  },
+  {
+    "name": "Leflunomide",
+    "class": "DMARD",
+    "target": "DHODH",
+    "source": "curated"
+  },
+  {
+    "name": "Etanercept",
+    "class": "TNF Inhibitor",
+    "target": "TNF",
+    "source": "curated"
+  },
+  {
+    "name": "Abatacept",
+    "class": "T-Cell Inhibitor",
+    "target": "CD80",
+    "source": "curated"
+  },
+  {
+    "name": "Rituximab",
+    "class": "Anti-CD20",
+    "target": "CD20",
+    "source": "curated"
+  },
+  {
+    "name": "Tocilizumab",
+    "class": "IL-6 Inhibitor",
+    "target": "IL6R",
+    "source": "curated"
+  },
+  {
+    "name": "Sarilumab",
+    "class": "IL-6 Inhibitor",
+    "target": "IL6R",
+    "source": "curated"
+  },
+  {
+    "name": "Baricitinib",
+    "class": "JAK Inhibitor",
+    "target": "JAK1",
+    "source": "curated"
+  },
+  {
+    "name": "Upadacitinib",
+    "class": "JAK Inhibitor",
+    "target": "JAK1",
+    "source": "curated"
+  },
+  {
+    "name": "Filgotinib",
+    "class": "JAK Inhibitor",
+    "target": "JAK1",
+    "source": "curated"
+  },
+  {
+    "name": "Anakinra",
+    "class": "IL-1 Inhibitor",
+    "target": "IL1R1",
+    "source": "curated"
+  },
+  {
+    "name": "Canakinumab",
+    "class": "IL-1 Inhibitor",
+    "target": "IL1B",
+    "source": "curated"
+  },
+  {
+    "name": "Secukinumab",
+    "class": "IL-17 Inhibitor",
+    "target": "IL17A",
+    "source": "curated"
+  },
+  {
+    "name": "Ixekizumab",
+    "class": "IL-17 Inhibitor",
+    "target": "IL17A",
+    "source": "curated"
+  },
+  {
+    "name": "Brodalumab",
+    "class": "IL-17 Inhibitor",
+    "target": "IL17RA",
+    "source": "curated"
+  },
+  {
+    "name": "Guselkumab",
+    "class": "IL-23 Inhibitor",
+    "target": "IL23A",
+    "source": "curated"
+  },
+  {
+    "name": "Risankizumab",
+    "class": "IL-23 Inhibitor",
+    "target": "IL23A",
+    "source": "curated"
+  },
+  {
+    "name": "Tildrakizumab",
+    "class": "IL-23 Inhibitor",
+    "target": "IL23A",
+    "source": "curated"
+  },
+  {
+    "name": "Allopurinol",
+    "class": "Xanthine Oxidase Inhibitor",
+    "target": "XDH",
+    "source": "curated"
+  },
+  {
+    "name": "Febuxostat",
+    "class": "Xanthine Oxidase Inhibitor",
+    "target": "XDH",
+    "source": "curated"
+  },
+  {
+    "name": "Colchicine",
+    "class": "Anti-Gout",
+    "target": "TUBB",
+    "source": "curated"
+  },
+  {
+    "name": "Probenecid",
+    "class": "Uricosuric",
+    "target": "ABCG2",
+    "source": "curated"
+  },
+  {
+    "name": "Cinacalcet",
+    "class": "Calcimimetic",
+    "target": "CASR",
+    "source": "curated"
+  },
+  {
+    "name": "Sevelamer",
+    "class": "Phosphate Binder",
+    "target": "PHOSPHATE",
+    "source": "curated"
+  },
+  {
+    "name": "Lanthanum",
+    "class": "Phosphate Binder",
+    "target": "PHOSPHATE",
+    "source": "curated"
+  },
+  {
+    "name": "Epoetin",
+    "class": "ESA",
+    "target": "EPOR",
+    "source": "curated"
+  },
+  {
+    "name": "Darbepoetin",
+    "class": "ESA",
+    "target": "EPOR",
+    "source": "curated"
+  },
+  {
+    "name": "Filgrastim",
+    "class": "G-CSF",
+    "target": "CSF3R",
+    "source": "curated"
+  },
+  {
+    "name": "Pegfilgrastim",
+    "class": "G-CSF",
+    "target": "CSF3R",
+    "source": "curated"
+  },
+  {
+    "name": "Romiplostim",
+    "class": "TPO Agonist",
+    "target": "MPL",
+    "source": "curated"
+  },
+  {
+    "name": "Eltrombopag",
+    "class": "TPO Agonist",
+    "target": "MPL",
+    "source": "curated"
+  },
+  {
+    "name": "Avatrombopag",
+    "class": "TPO Agonist",
+    "target": "MPL",
+    "source": "curated"
+  },
+  {
+    "name": "Desmopressin",
+    "class": "Vasopressin Analog",
+    "target": "AVPR2",
+    "source": "curated"
+  },
+  {
+    "name": "Octreotide",
+    "class": "Somatostatin Analog",
+    "target": "SSTR2",
+    "source": "curated"
+  },
+  {
+    "name": "Amifostine",
+    "class": "Cytoprotective",
+    "target": "DNA",
+    "source": "curated"
+  },
+  {
+    "name": "Bexarotene",
+    "class": "Retinoid",
+    "target": "RXRA",
+    "source": "curated"
+  },
+  {
+    "name": "Tretinoin",
+    "class": "Retinoid",
+    "target": "RARA",
+    "source": "curated"
+  },
+  {
+    "name": "Isotretinoin",
+    "class": "Retinoid",
+    "target": "RARA",
+    "source": "curated"
+  },
+  {
+    "name": "Alitretinoin",
+    "class": "Retinoid",
+    "target": "RARA",
+    "source": "curated"
+  },
+  {
+    "name": "Vismodegib",
+    "class": "Hedgehog Inhibitor",
+    "target": "SMO",
+    "source": "curated"
+  },
+  {
+    "name": "Sonidegib",
+    "class": "Hedgehog Inhibitor",
+    "target": "SMO",
+    "source": "curated"
+  },
+  {
+    "name": "Trametinib",
+    "class": "MEK Inhibitor",
+    "target": "MAP2K1",
+    "source": "curated"
+  },
+  {
+    "name": "Cobimetinib",
+    "class": "MEK Inhibitor",
+    "target": "MAP2K1",
+    "source": "curated"
+  },
+  {
+    "name": "Binimetinib",
+    "class": "MEK Inhibitor",
+    "target": "MAP2K1",
+    "source": "curated"
+  },
+  {
+    "name": "Vemurafenib",
+    "class": "BRAF Inhibitor",
+    "target": "BRAF",
+    "source": "curated"
+  },
+  {
+    "name": "Dabrafenib",
+    "class": "BRAF Inhibitor",
+    "target": "BRAF",
+    "source": "curated"
+  },
+  {
+    "name": "Encorafenib",
+    "class": "BRAF Inhibitor",
+    "target": "BRAF",
+    "source": "curated"
+  },
+  {
+    "name": "Crizotinib",
+    "class": "ALK Inhibitor",
+    "target": "ALK",
+    "source": "curated"
+  },
+  {
+    "name": "Ceritinib",
+    "class": "ALK Inhibitor",
+    "target": "ALK",
+    "source": "curated"
+  },
+  {
+    "name": "Alectinib",
+    "class": "ALK Inhibitor",
+    "target": "ALK",
+    "source": "curated"
+  },
+  {
+    "name": "Brigatinib",
+    "class": "ALK Inhibitor",
+    "target": "ALK",
+    "source": "curated"
+  },
+  {
+    "name": "Lorlatinib",
+    "class": "ALK Inhibitor",
+    "target": "ALK",
+    "source": "curated"
+  },
+  {
+    "name": "Sunitinib",
+    "class": "Multi-Kinase Inhibitor",
+    "target": "VEGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Sorafenib",
+    "class": "Multi-Kinase Inhibitor",
+    "target": "VEGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Pazopanib",
+    "class": "VEGFR Inhibitor",
+    "target": "VEGFR2",
+    "source": "curated"
+  },
+  {
+    "name": "Axitinib",
+    "class": "VEGFR Inhibitor",
+    "target": "VEGFR2",
+    "source": "curated"
+  },
+  {
+    "name": "Cabozantinib",
+    "class": "Multi-Kinase Inhibitor",
+    "target": "VEGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Lenvatinib",
+    "class": "Multi-Kinase Inhibitor",
+    "target": "VEGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Regorafenib",
+    "class": "Multi-Kinase Inhibitor",
+    "target": "VEGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Bevacizumab",
+    "class": "VEGF Inhibitor",
+    "target": "VEGFA",
+    "source": "curated"
+  },
+  {
+    "name": "Ramucirumab",
+    "class": "VEGFR2 Inhibitor",
+    "target": "KDR",
+    "source": "curated"
+  },
+  {
+    "name": "Trastuzumab",
+    "class": "HER2 Inhibitor",
+    "target": "ERBB2",
+    "source": "curated"
+  },
+  {
+    "name": "Pertuzumab",
+    "class": "HER2 Inhibitor",
+    "target": "ERBB2",
+    "source": "curated"
+  },
+  {
+    "name": "Lapatinib",
+    "class": "HER2/EGFR Inhibitor",
+    "target": "ERBB2",
+    "source": "curated"
+  },
+  {
+    "name": "Neratinib",
+    "class": "HER2 Inhibitor",
+    "target": "ERBB2",
+    "source": "curated"
+  },
+  {
+    "name": "Tucatinib",
+    "class": "HER2 Inhibitor",
+    "target": "ERBB2",
+    "source": "curated"
+  },
+  {
+    "name": "Cetuximab",
+    "class": "EGFR Inhibitor",
+    "target": "EGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Panitumumab",
+    "class": "EGFR Inhibitor",
+    "target": "EGFR",
+    "source": "curated"
+  },
+  {
+    "name": "Palbociclib",
+    "class": "CDK4/6 Inhibitor",
+    "target": "CDK4",
+    "source": "curated"
+  },
+  {
+    "name": "Ribociclib",
+    "class": "CDK4/6 Inhibitor",
+    "target": "CDK4",
+    "source": "curated"
+  },
+  {
+    "name": "Abemaciclib",
+    "class": "CDK4/6 Inhibitor",
+    "target": "CDK4",
+    "source": "curated"
+  },
+  {
+    "name": "Olaparib",
+    "class": "PARP Inhibitor",
+    "target": "PARP1",
+    "source": "curated"
+  },
+  {
+    "name": "Rucaparib",
+    "class": "PARP Inhibitor",
+    "target": "PARP1",
+    "source": "curated"
+  },
+  {
+    "name": "Niraparib",
+    "class": "PARP Inhibitor",
+    "target": "PARP1",
+    "source": "curated"
+  },
+  {
+    "name": "Talazoparib",
+    "class": "PARP Inhibitor",
+    "target": "PARP1",
+    "source": "curated"
+  },
+  {
+    "name": "Pembrolizumab",
+    "class": "PD-1 Inhibitor",
+    "target": "PDCD1",
+    "source": "curated"
+  },
+  {
+    "name": "Nivolumab",
+    "class": "PD-1 Inhibitor",
+    "target": "PDCD1",
+    "source": "curated"
+  },
+  {
+    "name": "Atezolizumab",
+    "class": "PD-L1 Inhibitor",
+    "target": "CD274",
+    "source": "curated"
+  },
+  {
+    "name": "Durvalumab",
+    "class": "PD-L1 Inhibitor",
+    "target": "CD274",
+    "source": "curated"
+  },
+  {
+    "name": "Avelumab",
+    "class": "PD-L1 Inhibitor",
+    "target": "CD274",
+    "source": "curated"
+  },
+  {
+    "name": "Ipilimumab",
+    "class": "CTLA-4 Inhibitor",
+    "target": "CTLA4",
+    "source": "curated"
+  },
+  {
+    "name": "Tretinoin",
+    "class": "Retinoid",
+    "target": "RARA",
+    "source": "curated"
+  },
+  {
+    "name": "Arsenic Trioxide",
+    "class": "Differentiating Agent",
+    "target": "PML",
+    "source": "curated"
+  },
+  {
+    "name": "Venetoclax",
+    "class": "BCL-2 Inhibitor",
+    "target": "BCL2",
+    "source": "curated"
+  }
+]

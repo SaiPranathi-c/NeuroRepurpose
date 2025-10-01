@@ -1,0 +1,56 @@
+{
+  "LISINOPRIL": {
+    "drug_name": "Lisinopril",
+    "targets": [
+      {
+        "target_name": "3.4.15.1",
+        "protein_name": "Angiotensin-converting enzyme",
+        "uniprot_id": "B0LPF0",
+        "mechanism": "Angiotensin-converting enzyme inhibitor",
+        "action_type": "INHIBITOR",
+        "target_type": "",
+        "source": "chembl"
+      }
+    ],
+    "primary_target": {
+      "name": "3.4.15.1",
+      "mechanism": "Angiotensin-converting enzyme inhibitor",
+      "action_type": "INHIBITOR"
+    },
+    "protein": {
+      "name": "Angiotensin-converting enzyme",
+      "gene": "3.4.15.1",
+      "uniprot_id": "B0LPF0",
+      "source": "chembl"
+    },
+    "pdb_structures": [],
+    "preferred_pdb": null
+  },
+  "INSULIN": {
+    "drug_name": "Insulin",
+    "targets": [
+      {
+        "target_name": "2.7.10.1",
+        "protein_name": "Insulin receptor",
+        "uniprot_id": "Q17RW0",
+        "mechanism": "Insulin receptor agonist",
+        "action_type": "AGONIST",
+        "target_type": "",
+        "source": "chembl"
+      }
+    ],
+    "primary_target": {
+      "name": "2.7.10.1",
+      "mechanism": "Insulin receptor agonist",
+      "action_type": "AGONIST"
+    },
+    "protein": {
+      "name": "Insulin receptor",
+      "gene": "2.7.10.1",
+      "uniprot_id": "Q17RW0",
+      "source": "chembl"
+    },
+    "pdb_structures": [],
+    "preferred_pdb": null
+  }
+}
